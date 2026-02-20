@@ -1,0 +1,494 @@
+{
+  "verification_time": "2026-01-20 14:04:16",
+  "total_tools": 40,
+  "tested_tools": 42,
+  "successful_tools": 42,
+  "failed_tools": 0,
+  "tool_details": [
+    {
+      "tool_name": "create_presentation",
+      "status": "success",
+      "execution_time": 0.014152050018310547,
+      "params": {}
+    },
+    {
+      "tool_name": "get_server_info",
+      "status": "success",
+      "execution_time": 0.007532358169555664,
+      "params": {}
+    },
+    {
+      "tool_name": "create_presentation",
+      "status": "success",
+      "execution_time": 0.01676630973815918,
+      "params": {}
+    },
+    {
+      "tool_name": "create_presentation",
+      "status": "success",
+      "execution_time": 0.017083168029785156,
+      "params": {
+        "id": "test_pres"
+      }
+    },
+    {
+      "tool_name": "list_presentations",
+      "status": "success",
+      "execution_time": 0.01001119613647461,
+      "params": {}
+    },
+    {
+      "tool_name": "get_presentation_info",
+      "status": "success",
+      "execution_time": 0.015783071517944336,
+      "params": {
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "set_core_properties",
+      "status": "success",
+      "execution_time": 0.012587785720825195,
+      "params": {
+        "title": "测试演示文稿",
+        "author": "测试用户",
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "save_presentation",
+      "status": "success",
+      "execution_time": 0.023067474365234375,
+      "params": {
+        "file_path": "test_save.pptx",
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "switch_presentation",
+      "status": "success",
+      "execution_time": 0.011553287506103516,
+      "params": {
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "create_presentation_from_template",
+      "status": "success",
+      "execution_time": 0.0342409610748291,
+      "params": {
+        "template_path": "business_blue_01.pptx",
+        "id": "test_from_template"
+      }
+    },
+    {
+      "tool_name": "open_presentation",
+      "status": "success",
+      "execution_time": 0.008586645126342773,
+      "params": {
+        "file_path": "test_presentation.pptx",
+        "id": "test_open"
+      }
+    },
+    {
+      "tool_name": "add_slide",
+      "status": "success",
+      "execution_time": 0.013668060302734375,
+      "params": {
+        "layout_index": 1,
+        "title": "测试幻灯片",
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "get_slide_info",
+      "status": "success",
+      "execution_time": 0.017504215240478516,
+      "params": {
+        "slide_index": 0,
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "extract_slide_text",
+      "status": "success",
+      "execution_time": 0.014194250106811523,
+      "params": {
+        "slide_index": 0,
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "extract_presentation_text",
+      "status": "success",
+      "execution_time": 0.011719465255737305,
+      "params": {
+        "presentation_id": "presentation_14",
+        "include_slide_info": true
+      }
+    },
+    {
+      "tool_name": "populate_placeholder",
+      "status": "success",
+      "execution_time": 0.011797189712524414,
+      "params": {
+        "slide_index": 0,
+        "placeholder_idx": 0,
+        "text": "测试占位符",
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "add_bullet_points",
+      "status": "success",
+      "execution_time": 0.011693239212036133,
+      "params": {
+        "slide_index": 0,
+        "placeholder_idx": 1,
+        "bullet_points": [
+          "点1",
+          "点2"
+        ],
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "manage_text",
+      "status": "success",
+      "execution_time": 0.010121345520019531,
+      "params": {
+        "slide_index": 0,
+        "operation": "add",
+        "left": 1.0,
+        "top": 1.0,
+        "width": 6.0,
+        "height": 2.0,
+        "text": "测试文本",
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "add_table",
+      "status": "success",
+      "execution_time": 0.012043476104736328,
+      "params": {
+        "slide_index": 0,
+        "rows": 2,
+        "cols": 3,
+        "left": 1.0,
+        "top": 1.0,
+        "width": 6.0,
+        "height": 3.0,
+        "data": [
+          [
+            "A1",
+            "B1",
+            "C1"
+          ],
+          [
+            "A2",
+            "B2",
+            "C2"
+          ]
+        ],
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "add_shape",
+      "status": "success",
+      "execution_time": 0.012629508972167969,
+      "params": {
+        "slide_index": 0,
+        "shape_type": "rectangle",
+        "left": 2.0,
+        "top": 2.0,
+        "width": 4.0,
+        "height": 2.0,
+        "text": "测试形状",
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "add_chart",
+      "status": "success",
+      "execution_time": 0.013084173202514648,
+      "params": {
+        "slide_index": 0,
+        "chart_type": "column",
+        "left": 1.0,
+        "top": 1.0,
+        "width": 7.0,
+        "height": 5.0,
+        "categories": [
+          "C1",
+          "C2"
+        ],
+        "series_names": [
+          "S1"
+        ],
+        "series_values": [
+          [
+            10,
+            20
+          ]
+        ],
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "get_template_file_info",
+      "status": "success",
+      "execution_time": 0.029387950897216797,
+      "params": {
+        "template_path": "business_blue_01.pptx"
+      }
+    },
+    {
+      "tool_name": "list_slide_templates",
+      "status": "success",
+      "execution_time": 0.01762676239013672,
+      "params": {}
+    },
+    {
+      "tool_name": "get_template_info",
+      "status": "success",
+      "execution_time": 0.015780210494995117,
+      "params": {
+        "template_id": "title_slide"
+      }
+    },
+    {
+      "tool_name": "apply_slide_template",
+      "status": "success",
+      "execution_time": 0.012647867202758789,
+      "params": {
+        "slide_index": 0,
+        "template_id": "title_slide",
+        "color_scheme": "modern_blue",
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "create_slide_from_template",
+      "status": "success",
+      "execution_time": 0.01682448387145996,
+      "params": {
+        "template_id": "text_with_image",
+        "color_scheme": "corporate_gray",
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "create_presentation_from_templates",
+      "status": "success",
+      "execution_time": 0.013073444366455078,
+      "params": {
+        "template_sequence": [
+          {
+            "template_id": "title_slide",
+            "content": {
+              "title": "测试"
+            }
+          }
+        ],
+        "color_scheme": "warm_red",
+        "presentation_title": "模板创建"
+      }
+    },
+    {
+      "tool_name": "auto_generate_presentation",
+      "status": "success",
+      "execution_time": 0.008605003356933594,
+      "params": {
+        "topic": "测试主题",
+        "slide_count": 2,
+        "presentation_type": "business",
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "apply_professional_design",
+      "status": "success",
+      "execution_time": 0.008661746978759766,
+      "params": {
+        "operation": "apply",
+        "slide_index": 0,
+        "color_scheme": "modern_blue",
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "manage_image",
+      "status": "success",
+      "execution_time": 0.008710622787475586,
+      "params": {
+        "slide_index": 0,
+        "operation": "add",
+        "image_source": "https://via.placeholder.com/300x200",
+        "source_type": "url",
+        "left": 1.0,
+        "top": 1.0,
+        "width": 3.0,
+        "height": 2.0,
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "manage_fonts",
+      "status": "success",
+      "execution_time": 0.0075266361236572266,
+      "params": {
+        "operation": "analyze",
+        "presentation_type": "business"
+      }
+    },
+    {
+      "tool_name": "optimize_slide_text",
+      "status": "success",
+      "execution_time": 0.014575958251953125,
+      "params": {
+        "slide_index": 0,
+        "auto_resize": true,
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "manage_hyperlinks",
+      "status": "success",
+      "execution_time": 0.012721061706542969,
+      "params": {
+        "operation": "add",
+        "slide_index": 0,
+        "shape_index": 0,
+        "text": "链接",
+        "url": "https://example.com",
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "update_chart_data",
+      "status": "success",
+      "execution_time": 0.010244131088256836,
+      "params": {
+        "slide_index": 0,
+        "shape_index": 0,
+        "categories": [
+          "新1",
+          "新2"
+        ],
+        "series_data": [
+          {
+            "name": "新系列",
+            "values": [
+              30,
+              40
+            ]
+          }
+        ],
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "add_connector",
+      "status": "success",
+      "execution_time": 0.008719921112060547,
+      "params": {
+        "slide_index": 0,
+        "connector_type": "straight",
+        "start_x": 1.0,
+        "start_y": 1.0,
+        "end_x": 3.0,
+        "end_y": 3.0,
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "manage_slide_masters",
+      "status": "success",
+      "execution_time": 0.008100748062133789,
+      "params": {
+        "operation": "list"
+      }
+    },
+    {
+      "tool_name": "manage_slide_transitions",
+      "status": "success",
+      "execution_time": 0.011693239212036133,
+      "params": {
+        "slide_index": 0,
+        "operation": "set",
+        "transition_type": "fade",
+        "duration": 1.0,
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "analyze_template_text_boxes",
+      "status": "success",
+      "execution_time": 0.03022480010986328,
+      "params": {
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "fill_text_boxes_with_content",
+      "status": "success",
+      "execution_time": 0.010549306869506836,
+      "params": {
+        "content_mapping": [
+          {
+            "slide_index": 0,
+            "shape_index": 0,
+            "content": "填充内容"
+          }
+        ],
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "auto_fill_template_text_boxes",
+      "status": "success",
+      "execution_time": 0.01055288314819336,
+      "params": {
+        "slide_contents": [
+          {
+            "slide_index": 0,
+            "content_list": [
+              "内容1",
+              "内容2"
+            ]
+          }
+        ],
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "apply_picture_effects",
+      "status": "success",
+      "execution_time": 0.009070396423339844,
+      "params": {
+        "slide_index": 0,
+        "shape_index": 0,
+        "effects": [
+          "brightness"
+        ],
+        "presentation_id": "presentation_14"
+      }
+    },
+    {
+      "tool_name": "format_table_cell",
+      "status": "success",
+      "execution_time": 0.008625507354736328,
+      "params": {
+        "slide_index": 0,
+        "shape_index": 0,
+        "row": 0,
+        "col": 0,
+        "font_size": 14,
+        "bold": true,
+        "presentation_id": "presentation_14"
+      }
+    }
+  ]
+}

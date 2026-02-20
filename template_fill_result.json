@@ -1,0 +1,166 @@
+{
+  "method": "auto",
+  "results": [
+    {
+      "slide_index": 0,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Error executing tool auto_fill_template_text_boxes: 2 validation errors for auto_fill_template_text_boxesArguments\nslide_contents.0.slide_index\n  Input should be a valid string [type=string_type, input_value=0, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type\nslide_contents.0.content_list\n  Input should be a valid string [type=string_type, input_value=['æ¼ç¤ºæç¨¿æ é¢', '...å¨æ­¤å¤æ·»å åå®¹'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type"
+            }
+          ],
+          "isError": true
+        }
+      }
+    },
+    {
+      "slide_index": 1,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Error executing tool auto_fill_template_text_boxes: 2 validation errors for auto_fill_template_text_boxesArguments\nslide_contents.0.slide_index\n  Input should be a valid string [type=string_type, input_value=1, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type\nslide_contents.0.content_list\n  Input should be a valid string [type=string_type, input_value=['æ¼ç¤ºæç¨¿æ é¢', '...å¨æ­¤å¤æ·»å åå®¹'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type"
+            }
+          ],
+          "isError": true
+        }
+      }
+    },
+    {
+      "slide_index": 2,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Error executing tool auto_fill_template_text_boxes: 2 validation errors for auto_fill_template_text_boxesArguments\nslide_contents.0.slide_index\n  Input should be a valid string [type=string_type, input_value=2, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type\nslide_contents.0.content_list\n  Input should be a valid string [type=string_type, input_value=['æ¼ç¤ºæç¨¿æ é¢', '...å¨æ­¤å¤æ·»å åå®¹'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type"
+            }
+          ],
+          "isError": true
+        }
+      }
+    },
+    {
+      "slide_index": 3,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Error executing tool auto_fill_template_text_boxes: 2 validation errors for auto_fill_template_text_boxesArguments\nslide_contents.0.slide_index\n  Input should be a valid string [type=string_type, input_value=3, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type\nslide_contents.0.content_list\n  Input should be a valid string [type=string_type, input_value=['æ¼ç¤ºæç¨¿æ é¢', 'æ¼ç¤ºæç¨¿å¯æ é¢'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type"
+            }
+          ],
+          "isError": true
+        }
+      }
+    },
+    {
+      "slide_index": 4,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Error executing tool auto_fill_template_text_boxes: 2 validation errors for auto_fill_template_text_boxesArguments\nslide_contents.0.slide_index\n  Input should be a valid string [type=string_type, input_value=4, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type\nslide_contents.0.content_list\n  Input should be a valid string [type=string_type, input_value=['æ¼ç¤ºæç¨¿æ é¢', '...å¨æ­¤å¤æ·»å åå®¹'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type"
+            }
+          ],
+          "isError": true
+        }
+      }
+    },
+    {
+      "slide_index": 5,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Error executing tool auto_fill_template_text_boxes: 2 validation errors for auto_fill_template_text_boxesArguments\nslide_contents.0.slide_index\n  Input should be a valid string [type=string_type, input_value=5, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type\nslide_contents.0.content_list\n  Input should be a valid string [type=string_type, input_value=['æ¼ç¤ºæç¨¿æ é¢', '...å¨æ­¤å¤æ·»å åå®¹'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type"
+            }
+          ],
+          "isError": true
+        }
+      }
+    },
+    {
+      "slide_index": 6,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Error executing tool auto_fill_template_text_boxes: 2 validation errors for auto_fill_template_text_boxesArguments\nslide_contents.0.slide_index\n  Input should be a valid string [type=string_type, input_value=6, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type\nslide_contents.0.content_list\n  Input should be a valid string [type=string_type, input_value=['æ¼ç¤ºæç¨¿æ é¢', '...å¨æ­¤å¤æ·»å åå®¹'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type"
+            }
+          ],
+          "isError": true
+        }
+      }
+    },
+    {
+      "slide_index": 7,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Error executing tool auto_fill_template_text_boxes: 2 validation errors for auto_fill_template_text_boxesArguments\nslide_contents.0.slide_index\n  Input should be a valid string [type=string_type, input_value=7, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type\nslide_contents.0.content_list\n  Input should be a valid string [type=string_type, input_value=['æ¼ç¤ºæç¨¿æ é¢', '...è¦ä¿®æ¹æ­¤ææ¬ã'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type"
+            }
+          ],
+          "isError": true
+        }
+      }
+    },
+    {
+      "slide_index": 8,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Error executing tool auto_fill_template_text_boxes: 2 validation errors for auto_fill_template_text_boxesArguments\nslide_contents.0.slide_index\n  Input should be a valid string [type=string_type, input_value=8, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type\nslide_contents.0.content_list\n  Input should be a valid string [type=string_type, input_value=['æ¼ç¤ºæç¨¿æ é¢', '...å¨æ­¤å¤æ·»å åå®¹'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type"
+            }
+          ],
+          "isError": true
+        }
+      }
+    },
+    {
+      "slide_index": 9,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Error executing tool auto_fill_template_text_boxes: 2 validation errors for auto_fill_template_text_boxesArguments\nslide_contents.0.slide_index\n  Input should be a valid string [type=string_type, input_value=9, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type\nslide_contents.0.content_list\n  Input should be a valid string [type=string_type, input_value=['æ¼ç¤ºæç¨¿æ é¢', '...å¨æ­¤å¤æ·»å åå®¹'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type"
+            }
+          ],
+          "isError": true
+        }
+      }
+    }
+  ],
+  "success": true
+}

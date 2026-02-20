@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Output files
+*.pptx
+*.pdf
+*.docx
+*.xlsx
+
+# Test output
+test_output/
+static/
+
+# Large files
+*.chm
+*.mp4
+
+# Temporary files
+temp/
+tmp/
+
+# MCP server specific
+.mcp/
+
+# Project specific
+Office-PowerPoint-MCP-Server-main/venv/
+Office-PowerPoint-MCP-Server-main/.venv/
+Office-PowerPoint-MCP-Server-main/__pycache__/
+Office-PowerPoint-MCP-Server-main/*.pptx
+Office-PowerPoint-MCP-Server-main/*.json

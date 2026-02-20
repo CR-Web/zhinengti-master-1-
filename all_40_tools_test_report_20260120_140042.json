@@ -1,0 +1,2582 @@
+{
+  "start_time": "2026-01-20 14:00:39",
+  "total_tools": 40,
+  "tested_tools": 41,
+  "passed_tools": 41,
+  "failed_tools": 0,
+  "tool_results": [
+    {
+      "tool_name": "get_server_info",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"name\": \"PowerPoint MCP Server - Enhanced Edition\",\n  \"version\": \"2.1.0\",\n  \"total_tools\": 32,\n  \"loaded_presentations\": 10,\n  \"current_presentation\": null,\n  \"features\": [\n    \"Presentation Management (7 tools)\",\n    \"Content Management (6 tools)\",\n    \"Template Operations (7 tools)\",\n    \"Structural Elements (4 tools)\",\n    \"Professional Design (3 tools)\",\n    \"Specialized Features (5 tools)\"\n  ],\n  \"improvements\": [\n    \"32 specialized tools organized into 11 focused modules\",\n    \"68+ utility functions across 7 organized utility modules\",\n    \"Enhanced parameter handling and validation\",\n    \"Unified operation interfaces with comprehensive coverage\",\n    \"Advanced template system with auto-generation capabilities\",\n    \"Professional design tools with multiple effects and styling\",\n    \"Specialized features including hyperlinks, connectors, slide masters\",\n    \"Dynamic text sizing and intelligent wrapping\",\n    \"Advanced visual effects and styling\",\n    \"Content-aware optimization and validation\",\n    \"Complete PowerPoint lifecycle management\",\n    \"Modular architecture for better maintainability\"\n  ],\n  \"new_enhanced_features\": [\n    \"Hyperlink Management - Add, update, remove, and list hyperlinks in text\",\n    \"Advanced Chart Data Updates - Replace chart data with new categories and series\",\n    \"Advanced Text Run Formatting - Apply formatting to specific text runs\",\n    \"Shape Connectors - Add connector lines and arrows between points\",\n    \"Slide Master Management - Access and manage slide masters and layouts\",\n    \"Slide Transitions - Basic transition management (placeholder for future)\"\n  ]\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "name": "PowerPoint MCP Server - Enhanced Edition",
+              "version": "2.1.0",
+              "total_tools": 32,
+              "loaded_presentations": 10,
+              "current_presentation": null,
+              "features": [
+                "Presentation Management (7 tools)",
+                "Content Management (6 tools)",
+                "Template Operations (7 tools)",
+                "Structural Elements (4 tools)",
+                "Professional Design (3 tools)",
+                "Specialized Features (5 tools)"
+              ],
+              "improvements": [
+                "32 specialized tools organized into 11 focused modules",
+                "68+ utility functions across 7 organized utility modules",
+                "Enhanced parameter handling and validation",
+                "Unified operation interfaces with comprehensive coverage",
+                "Advanced template system with auto-generation capabilities",
+                "Professional design tools with multiple effects and styling",
+                "Specialized features including hyperlinks, connectors, slide masters",
+                "Dynamic text sizing and intelligent wrapping",
+                "Advanced visual effects and styling",
+                "Content-aware optimization and validation",
+                "Complete PowerPoint lifecycle management",
+                "Modular architecture for better maintainability"
+              ],
+              "new_enhanced_features": [
+                "Hyperlink Management - Add, update, remove, and list hyperlinks in text",
+                "Advanced Chart Data Updates - Replace chart data with new categories and series",
+                "Advanced Text Run Formatting - Apply formatting to specific text runs",
+                "Shape Connectors - Add connector lines and arrows between points",
+                "Slide Master Management - Access and manage slide masters and layouts",
+                "Slide Transitions - Basic transition management (placeholder for future)"
+              ]
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.014000177383422852
+    },
+    {
+      "tool_name": "create_presentation",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"presentation_id\": \"presentation_11\",\n  \"message\": \"Created new presentation with ID: presentation_11\",\n  \"slide_count\": 0\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "presentation_id": "presentation_11",
+              "message": "Created new presentation with ID: presentation_11",
+              "slide_count": 0
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.0365908145904541
+    },
+    {
+      "tool_name": "create_presentation",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"presentation_id\": \"test_presentation_1\",\n  \"message\": \"Created new presentation with ID: test_presentation_1\",\n  \"slide_count\": 0\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "presentation_id": "test_presentation_1",
+              "message": "Created new presentation with ID: test_presentation_1",
+              "slide_count": 0
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.08048868179321289
+    },
+    {
+      "tool_name": "create_presentation_from_template",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"presentation_id\": \"test_from_template\",\n  \"message\": \"Created new presentation from template 'business_blue_01.pptx' with ID: test_from_template\",\n  \"template_path\": \"business_blue_01.pptx\",\n  \"slide_count\": 10,\n  \"layout_count\": 11\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "presentation_id": "test_from_template",
+              "message": "Created new presentation from template 'business_blue_01.pptx' with ID: test_from_template",
+              "template_path": "business_blue_01.pptx",
+              "slide_count": 10,
+              "layout_count": 11
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.0653538703918457
+    },
+    {
+      "tool_name": "list_presentations",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"presentations\": [\n    {\n      \"id\": \"check_presentation\",\n      \"slide_count\": 17,\n      \"is_current\": false\n    },\n    {\n      \"id\": \"self_intro_presentation\",\n      \"slide_count\": 16,\n      \"is_current\": false\n    },\n    {\n      \"id\": \"template_analysis\",\n      \"slide_count\": 10,\n      \"is_current\": false\n    },\n    {\n      \"id\": \"placeholder_check\",\n      \"slide_count\": 10,\n      \"is_current\": false\n    },\n    {\n      \"id\": \"fixed_text_presentation\",\n      \"slide_count\": 17,\n      \"is_current\": false\n    },\n    {\n      \"id\": \"optimized_text_presentation\",\n      \"slide_count\": 17,\n      \"is_current\": false\n    },\n    {\n      \"id\": \"åºäºæ¨¡æ¿çæ¼ç¤ºæç¨¿\",\n      \"slide_count\": 0,\n      \"is_current\": false\n    },\n    {\n      \"id\": \"æµè¯æ¼ç¤ºæç¨¿\",\n      \"slide_count\": 0,\n      \"is_current\": false\n    },\n    {\n      \"id\": \"2b07ba68-5836-4046-8b51-9068ce5e4409\",\n      \"slide_count\": 7,\n      \"is_current\": false\n    },\n    {\n      \"id\": \"presentation_10\",\n      \"slide_count\": 10,\n      \"is_current\": false\n    },\n    {\n      \"id\": \"presentation_11\",\n      \"slide_count\": 0,\n      \"is_current\": false\n    },\n    {\n      \"id\": \"test_presentation_1\",\n      \"slide_count\": 0,\n      \"is_current\": false\n    },\n    {\n      \"id\": \"test_from_template\",\n      \"slide_count\": 10,\n      \"is_current\": false\n    }\n  ],\n  \"current_presentation_id\": null,\n  \"total_presentations\": 13\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "presentations": [
+                {
+                  "id": "check_presentation",
+                  "slide_count": 17,
+                  "is_current": false
+                },
+                {
+                  "id": "self_intro_presentation",
+                  "slide_count": 16,
+                  "is_current": false
+                },
+                {
+                  "id": "template_analysis",
+                  "slide_count": 10,
+                  "is_current": false
+                },
+                {
+                  "id": "placeholder_check",
+                  "slide_count": 10,
+                  "is_current": false
+                },
+                {
+                  "id": "fixed_text_presentation",
+                  "slide_count": 17,
+                  "is_current": false
+                },
+                {
+                  "id": "optimized_text_presentation",
+                  "slide_count": 17,
+                  "is_current": false
+                },
+                {
+                  "id": "åºäºæ¨¡æ¿çæ¼ç¤ºæç¨¿",
+                  "slide_count": 0,
+                  "is_current": false
+                },
+                {
+                  "id": "æµè¯æ¼ç¤ºæç¨¿",
+                  "slide_count": 0,
+                  "is_current": false
+                },
+                {
+                  "id": "2b07ba68-5836-4046-8b51-9068ce5e4409",
+                  "slide_count": 7,
+                  "is_current": false
+                },
+                {
+                  "id": "presentation_10",
+                  "slide_count": 10,
+                  "is_current": false
+                },
+                {
+                  "id": "presentation_11",
+                  "slide_count": 0,
+                  "is_current": false
+                },
+                {
+                  "id": "test_presentation_1",
+                  "slide_count": 0,
+                  "is_current": false
+                },
+                {
+                  "id": "test_from_template",
+                  "slide_count": 10,
+                  "is_current": false
+                }
+              ],
+              "current_presentation_id": null,
+              "total_presentations": 13
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.03306746482849121
+    },
+    {
+      "tool_name": "get_presentation_info",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"slide_count\": 0,\n  \"layout_count\": 11,\n  \"slide_layouts\": [\n    {\n      \"index\": 0,\n      \"name\": \"Title Slide\",\n      \"placeholder_count\": 5\n    },\n    {\n      \"index\": 1,\n      \"name\": \"Title and Content\",\n      \"placeholder_count\": 5\n    },\n    {\n      \"index\": 2,\n      \"name\": \"Section Header\",\n      \"placeholder_count\": 5\n    },\n    {\n      \"index\": 3,\n      \"name\": \"Two Content\",\n      \"placeholder_count\": 6\n    },\n    {\n      \"index\": 4,\n      \"name\": \"Comparison\",\n      \"placeholder_count\": 8\n    },\n    {\n      \"index\": 5,\n      \"name\": \"Title Only\",\n      \"placeholder_count\": 4\n    },\n    {\n      \"index\": 6,\n      \"name\": \"Blank\",\n      \"placeholder_count\": 3\n    },\n    {\n      \"index\": 7,\n      \"name\": \"Content with Caption\",\n      \"placeholder_count\": 6\n    },\n    {\n      \"index\": 8,\n      \"name\": \"Picture with Caption\",\n      \"placeholder_count\": 6\n    },\n    {\n      \"index\": 9,\n      \"name\": \"Title and Vertical Text\",\n      \"placeholder_count\": 5\n    },\n    {\n      \"index\": 10,\n      \"name\": \"Vertical Title and Text\",\n      \"placeholder_count\": 5\n    }\n  ],\n  \"core_properties\": {\n    \"title\": \"\",\n    \"subject\": \"\",\n    \"author\": \"\",\n    \"keywords\": \"\",\n    \"comments\": \"generated using python-pptx\",\n    \"created\": \"2013-01-27T09:14:16\",\n    \"last_modified_by\": \"Steve Canny\",\n    \"modified\": \"2013-01-27T09:15:58\"\n  },\n  \"slide_width\": 9144000,\n  \"slide_height\": 6858000,\n  \"presentation_id\": \"presentation_11\"\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "slide_count": 0,
+              "layout_count": 11,
+              "slide_layouts": [
+                {
+                  "index": 0,
+                  "name": "Title Slide",
+                  "placeholder_count": 5
+                },
+                {
+                  "index": 1,
+                  "name": "Title and Content",
+                  "placeholder_count": 5
+                },
+                {
+                  "index": 2,
+                  "name": "Section Header",
+                  "placeholder_count": 5
+                },
+                {
+                  "index": 3,
+                  "name": "Two Content",
+                  "placeholder_count": 6
+                },
+                {
+                  "index": 4,
+                  "name": "Comparison",
+                  "placeholder_count": 8
+                },
+                {
+                  "index": 5,
+                  "name": "Title Only",
+                  "placeholder_count": 4
+                },
+                {
+                  "index": 6,
+                  "name": "Blank",
+                  "placeholder_count": 3
+                },
+                {
+                  "index": 7,
+                  "name": "Content with Caption",
+                  "placeholder_count": 6
+                },
+                {
+                  "index": 8,
+                  "name": "Picture with Caption",
+                  "placeholder_count": 6
+                },
+                {
+                  "index": 9,
+                  "name": "Title and Vertical Text",
+                  "placeholder_count": 5
+                },
+                {
+                  "index": 10,
+                  "name": "Vertical Title and Text",
+                  "placeholder_count": 5
+                }
+              ],
+              "core_properties": {
+                "title": "",
+                "subject": "",
+                "author": "",
+                "keywords": "",
+                "comments": "generated using python-pptx",
+                "created": "2013-01-27T09:14:16",
+                "last_modified_by": "Steve Canny",
+                "modified": "2013-01-27T09:15:58"
+              },
+              "slide_width": 9144000,
+              "slide_height": 6858000,
+              "presentation_id": "presentation_11"
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.04187941551208496
+    },
+    {
+      "tool_name": "set_core_properties",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"message\": \"Core properties updated successfully\"\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "message": "Core properties updated successfully"
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.032557010650634766
+    },
+    {
+      "tool_name": "save_presentation",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"message\": \"Presentation saved to test_presentation_20260120_140042.pptx\",\n  \"file_path\": \"test_presentation_20260120_140042.pptx\"\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "message": "Presentation saved to test_presentation_20260120_140042.pptx",
+              "file_path": "test_presentation_20260120_140042.pptx"
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.04844808578491211
+    },
+    {
+      "tool_name": "switch_presentation",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"message\": \"Switched from presentation 'None' to 'presentation_11'\",\n  \"previous_presentation_id\": null,\n  \"current_presentation_id\": \"presentation_11\"\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "message": "Switched from presentation 'None' to 'presentation_11'",
+              "previous_presentation_id": null,
+              "current_presentation_id": "presentation_11"
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.036363840103149414
+    },
+    {
+      "tool_name": "add_slide",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"message\": \"Added slide 0 with layout 1\",\n  \"slide_index\": 0,\n  \"layout_name\": \"Title and Content\"\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "message": "Added slide 0 with layout 1",
+              "slide_index": 0,
+              "layout_name": "Title and Content"
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.012947559356689453
+    },
+    {
+      "tool_name": "get_slide_info",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"slide_index\": 0,\n  \"layout_name\": \"Title and Content\",\n  \"placeholder_count\": 2,\n  \"placeholders\": [\n    {\n      \"idx\": 0,\n      \"type\": \"TITLE (1)\",\n      \"name\": \"Title 1\"\n    },\n    {\n      \"idx\": 1,\n      \"type\": \"OBJECT (7)\",\n      \"name\": \"Content Placeholder 2\"\n    }\n  ],\n  \"shape_count\": 2,\n  \"shapes\": [\n    {\n      \"index\": 0,\n      \"name\": \"Title 1\",\n      \"shape_type\": \"PLACEHOLDER (14)\",\n      \"left\": 457200,\n      \"top\": 274638,\n      \"width\": 8229600,\n      \"height\": 1143000\n    },\n    {\n      \"index\": 1,\n      \"name\": \"Content Placeholder 2\",\n      \"shape_type\": \"PLACEHOLDER (14)\",\n      \"left\": 457200,\n      \"top\": 1600200,\n      \"width\": 8229600,\n      \"height\": 4525963\n    }\n  ]\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "slide_index": 0,
+              "layout_name": "Title and Content",
+              "placeholder_count": 2,
+              "placeholders": [
+                {
+                  "idx": 0,
+                  "type": "TITLE (1)",
+                  "name": "Title 1"
+                },
+                {
+                  "idx": 1,
+                  "type": "OBJECT (7)",
+                  "name": "Content Placeholder 2"
+                }
+              ],
+              "shape_count": 2,
+              "shapes": [
+                {
+                  "index": 0,
+                  "name": "Title 1",
+                  "shape_type": "PLACEHOLDER (14)",
+                  "left": 457200,
+                  "top": 274638,
+                  "width": 8229600,
+                  "height": 1143000
+                },
+                {
+                  "index": 1,
+                  "name": "Content Placeholder 2",
+                  "shape_type": "PLACEHOLDER (14)",
+                  "left": 457200,
+                  "top": 1600200,
+                  "width": 8229600,
+                  "height": 4525963
+                }
+              ]
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.013012409210205078
+    },
+    {
+      "tool_name": "extract_slide_text",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"success\": true,\n  \"text_content\": {\n    \"slide_title\": \"æµè¯å¹»ç¯ç\",\n    \"placeholders\": [\n      {\n        \"shape_index\": 0,\n        \"shape_name\": \"Title 1\",\n        \"shape_type\": \"PLACEHOLDER (14)\",\n        \"text\": \"æµè¯å¹»ç¯ç\",\n        \"placeholder_type\": \"TITLE (1)\",\n        \"placeholder_idx\": 0\n      }\n    ],\n    \"text_shapes\": [],\n    \"table_text\": [],\n    \"all_text_combined\": \"æµè¯å¹»ç¯ç\\næµè¯å¹»ç¯ç\"\n  },\n  \"total_text_shapes\": 1,\n  \"has_title\": true,\n  \"has_tables\": false,\n  \"slide_index\": 0\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "success": true,
+              "text_content": {
+                "slide_title": "æµè¯å¹»ç¯ç",
+                "placeholders": [
+                  {
+                    "shape_index": 0,
+                    "shape_name": "Title 1",
+                    "shape_type": "PLACEHOLDER (14)",
+                    "text": "æµè¯å¹»ç¯ç",
+                    "placeholder_type": "TITLE (1)",
+                    "placeholder_idx": 0
+                  }
+                ],
+                "text_shapes": [],
+                "table_text": [],
+                "all_text_combined": "æµè¯å¹»ç¯ç\næµè¯å¹»ç¯ç"
+              },
+              "total_text_shapes": 1,
+              "has_title": true,
+              "has_tables": false,
+              "slide_index": 0
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.009034872055053711
+    },
+    {
+      "tool_name": "extract_presentation_text",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"success\": true,\n  \"presentation_id\": \"presentation_11\",\n  \"total_slides\": 1,\n  \"slides_with_text\": 1,\n  \"total_text_shapes\": 1,\n  \"slides_with_titles\": 1,\n  \"slides_with_tables\": 0,\n  \"slides_text\": [\n    {\n      \"slide_index\": 0,\n      \"text_content\": {\n        \"slide_title\": \"æµè¯å¹»ç¯ç\",\n        \"placeholders\": [\n          {\n            \"shape_index\": 0,\n            \"shape_name\": \"Title 1\",\n            \"shape_type\": \"PLACEHOLDER (14)\",\n            \"text\": \"æµè¯å¹»ç¯ç\",\n            \"placeholder_type\": \"TITLE (1)\",\n            \"placeholder_idx\": 0\n          }\n        ],\n        \"text_shapes\": [],\n        \"table_text\": [],\n        \"all_text_combined\": \"æµè¯å¹»ç¯ç\\næµè¯å¹»ç¯ç\"\n      },\n      \"layout_name\": \"Title and Content\",\n      \"total_text_shapes\": 1,\n      \"has_title\": true,\n      \"has_tables\": false\n    }\n  ],\n  \"all_presentation_text_combined\": \"=== SLIDE 1 ===\\næµè¯å¹»ç¯ç\\næµè¯å¹»ç¯ç\\n\"\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "success": true,
+              "presentation_id": "presentation_11",
+              "total_slides": 1,
+              "slides_with_text": 1,
+              "total_text_shapes": 1,
+              "slides_with_titles": 1,
+              "slides_with_tables": 0,
+              "slides_text": [
+                {
+                  "slide_index": 0,
+                  "text_content": {
+                    "slide_title": "æµè¯å¹»ç¯ç",
+                    "placeholders": [
+                      {
+                        "shape_index": 0,
+                        "shape_name": "Title 1",
+                        "shape_type": "PLACEHOLDER (14)",
+                        "text": "æµè¯å¹»ç¯ç",
+                        "placeholder_type": "TITLE (1)",
+                        "placeholder_idx": 0
+                      }
+                    ],
+                    "text_shapes": [],
+                    "table_text": [],
+                    "all_text_combined": "æµè¯å¹»ç¯ç\næµè¯å¹»ç¯ç"
+                  },
+                  "layout_name": "Title and Content",
+                  "total_text_shapes": 1,
+                  "has_title": true,
+                  "has_tables": false
+                }
+              ],
+              "all_presentation_text_combined": "=== SLIDE 1 ===\næµè¯å¹»ç¯ç\næµè¯å¹»ç¯ç\n"
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.009353876113891602
+    },
+    {
+      "tool_name": "populate_placeholder",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"message\": \"Populated placeholder 0 on slide 0\"\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "message": "Populated placeholder 0 on slide 0"
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.009031057357788086
+    },
+    {
+      "tool_name": "add_bullet_points",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"message\": \"Added 3 bullet points to placeholder 1 on slide 0\"\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "message": "Added 3 bullet points to placeholder 1 on slide 0"
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.009032249450683594
+    },
+    {
+      "tool_name": "manage_text",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"message\": \"Added text box to slide 0\",\n  \"shape_index\": 2,\n  \"text\": \"è¿æ¯ä¸ä¸ªæµè¯ææ¬æ¡ï¼ç¨äºæµè¯MCPæå¡å¨çææ¬ç®¡çåè½ã\"\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "message": "Added text box to slide 0",
+              "shape_index": 2,
+              "text": "è¿æ¯ä¸ä¸ªæµè¯ææ¬æ¡ï¼ç¨äºæµè¯MCPæå¡å¨çææ¬ç®¡çåè½ã"
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.009572744369506836
+    },
+    {
+      "tool_name": "add_table",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"message\": \"Added 3x3 table to slide 0\",\n  \"shape_index\": 3,\n  \"rows\": 3,\n  \"cols\": 3\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "message": "Added 3x3 table to slide 0",
+              "shape_index": 3,
+              "rows": 3,
+              "cols": 3
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.009447097778320312
+    },
+    {
+      "tool_name": "add_shape",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"message\": \"Added rectangle shape to slide 0\",\n  \"shape_index\": 4\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "message": "Added rectangle shape to slide 0",
+              "shape_index": 4
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.009665489196777344
+    },
+    {
+      "tool_name": "add_chart",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"message\": \"Added column chart to slide 0\",\n  \"shape_index\": 5,\n  \"chart_type\": \"column\",\n  \"series_count\": 2,\n  \"categories_count\": 3\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "message": "Added column chart to slide 0",
+              "shape_index": 5,
+              "chart_type": "column",
+              "series_count": 2,
+              "categories_count": 3
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.012357234954833984
+    },
+    {
+      "tool_name": "get_template_file_info",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"template_path\": \"business_blue_01.pptx\",\n  \"file_size_bytes\": 174060,\n  \"slide_count\": 10,\n  \"layout_count\": 11,\n  \"slide_layouts\": [\n    {\n      \"index\": 0,\n      \"name\": \"æ é¢å¹»ç¯ç\",\n      \"placeholder_count\": 5\n    },\n    {\n      \"index\": 1,\n      \"name\": \"æ é¢ååå®¹\",\n      \"placeholder_count\": 5\n    },\n    {\n      \"index\": 2,\n      \"name\": \"èæ é¢\",\n      \"placeholder_count\": 5\n    },\n    {\n      \"index\": 3,\n      \"name\": \"ä¸¤æ åå®¹\",\n      \"placeholder_count\": 6\n    },\n    {\n      \"index\": 4,\n      \"name\": \"æ¯è¾\",\n      \"placeholder_count\": 8\n    },\n    {\n      \"index\": 5,\n      \"name\": \"ä»æ é¢\",\n      \"placeholder_count\": 4\n    },\n    {\n      \"index\": 6,\n      \"name\": \"ç©ºç½\",\n      \"placeholder_count\": 3\n    },\n    {\n      \"index\": 7,\n      \"name\": \"åå®¹ä¸æ é¢\",\n      \"placeholder_count\": 6\n    },\n    {\n      \"index\": 8,\n      \"name\": \"å¾çä¸æ é¢\",\n      \"placeholder_count\": 6\n    },\n    {\n      \"index\": 9,\n      \"name\": \"æ é¢åç«ææå­\",\n      \"placeholder_count\": 5\n    },\n    {\n      \"index\": 10,\n      \"name\": \"ç«ç\",\n      \"placeholder_count\": 5\n    }\n  ],\n  \"core_properties\": {\n    \"title\": \"\",\n    \"subject\": \"\",\n    \"author\": \"86181\",\n    \"keywords\": \"\",\n    \"comments\": \"\",\n    \"created\": \"2020-02-21T12:21:00\",\n    \"last_modified_by\": \"å¼å¼\",\n    \"modified\": \"2026-01-12T05:48:28\"\n  }\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "template_path": "business_blue_01.pptx",
+              "file_size_bytes": 174060,
+              "slide_count": 10,
+              "layout_count": 11,
+              "slide_layouts": [
+                {
+                  "index": 0,
+                  "name": "æ é¢å¹»ç¯ç",
+                  "placeholder_count": 5
+                },
+                {
+                  "index": 1,
+                  "name": "æ é¢ååå®¹",
+                  "placeholder_count": 5
+                },
+                {
+                  "index": 2,
+                  "name": "èæ é¢",
+                  "placeholder_count": 5
+                },
+                {
+                  "index": 3,
+                  "name": "ä¸¤æ åå®¹",
+                  "placeholder_count": 6
+                },
+                {
+                  "index": 4,
+                  "name": "æ¯è¾",
+                  "placeholder_count": 8
+                },
+                {
+                  "index": 5,
+                  "name": "ä»æ é¢",
+                  "placeholder_count": 4
+                },
+                {
+                  "index": 6,
+                  "name": "ç©ºç½",
+                  "placeholder_count": 3
+                },
+                {
+                  "index": 7,
+                  "name": "åå®¹ä¸æ é¢",
+                  "placeholder_count": 6
+                },
+                {
+                  "index": 8,
+                  "name": "å¾çä¸æ é¢",
+                  "placeholder_count": 6
+                },
+                {
+                  "index": 9,
+                  "name": "æ é¢åç«ææå­",
+                  "placeholder_count": 5
+                },
+                {
+                  "index": 10,
+                  "name": "ç«ç",
+                  "placeholder_count": 5
+                }
+              ],
+              "core_properties": {
+                "title": "",
+                "subject": "",
+                "author": "86181",
+                "keywords": "",
+                "comments": "",
+                "created": "2020-02-21T12:21:00",
+                "last_modified_by": "å¼å¼",
+                "modified": "2026-01-12T05:48:28"
+              }
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.024599313735961914
+    },
+    {
+      "tool_name": "list_slide_templates",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"available_templates\": [\n    {\n      \"id\": \"title_slide\",\n      \"name\": \"Dynamic Title Slide\",\n      \"description\": \"Main title slide with gradient background and text effects\",\n      \"layout_type\": \"title\",\n      \"element_count\": 4\n    },\n    {\n      \"id\": \"text_with_image\",\n      \"name\": \"Dynamic Text + Image\",\n      \"description\": \"Text content with stylized image and interactive elements\",\n      \"layout_type\": \"content\",\n      \"element_count\": 6\n    },\n    {\n      \"id\": \"two_column_text\",\n      \"name\": \"Two Columns of Text\",\n      \"description\": \"Two equal columns of text content with dynamic sizing\",\n      \"layout_type\": \"content\",\n      \"element_count\": 3\n    },\n    {\n      \"id\": \"two_column_text_images\",\n      \"name\": \"Two Columns Text + Images\",\n      \"description\": \"Two columns with text and corresponding images with effects\",\n      \"layout_type\": \"content\",\n      \"element_count\": 5\n    },\n    {\n      \"id\": \"three_column_layout\",\n      \"name\": \"Three Columns Text + Images\",\n      \"description\": \"Three equal columns with text and images with effects\",\n      \"layout_type\": \"content\",\n      \"element_count\": 7\n    },\n    {\n      \"id\": \"agenda_slide\",\n      \"name\": \"Agenda/Directory Page\",\n      \"description\": \"Table of contents or agenda overview with styling\",\n      \"layout_type\": \"content\",\n      \"element_count\": 3\n    },\n    {\n      \"id\": \"chapter_intro\",\n      \"name\": \"Chapter Introduction Page\",\n      \"description\": \"Section divider with chapter number and title with effects\",\n      \"layout_type\": \"content\",\n      \"element_count\": 4\n    },\n    {\n      \"id\": \"thank_you_slide\",\n      \"name\": \"Thank You/End Page\",\n      \"description\": \"Closing slide with contact information and effects\",\n      \"layout_type\": \"content\",\n      \"element_count\": 3\n    },\n    {\n      \"id\": \"timeline_slide\",\n      \"name\": \"Timeline Page\",\n      \"description\": \"Horizontal timeline with milestones and effects\",\n      \"layout_type\": \"content\",\n      \"element_count\": 10\n    },\n    {\n      \"id\": \"data_table_slide\",\n      \"name\": \"Data Table Page\",\n      \"description\": \"Slide focused on tabular data presentation with styling\",\n      \"layout_type\": \"content\",\n      \"element_count\": 3\n    },\n    {\n      \"id\": \"chart_comparison\",\n      \"name\": \"Chart Comparison Page\",\n      \"description\": \"Two charts side by side for comparison with effects\",\n      \"layout_type\": \"content\",\n      \"element_count\": 4\n    },\n    {\n      \"id\": \"full_image_slide\",\n      \"name\": \"Full Image with Overlay Text\",\n      \"description\": \"Large background image with text overlay and effects\",\n      \"layout_type\": \"content\",\n      \"element_count\": 4\n    },\n    {\n      \"id\": \"process_flow\",\n      \"name\": \"Process Flow Diagram\",\n      \"description\": \"Step-by-step process visualization with enhanced effects\",\n      \"layout_type\": \"content\",\n      \"element_count\": 13\n    },\n    {\n      \"id\": \"quote_testimonial\",\n      \"name\": \"Quote/Testimonial Slide\",\n      \"description\": \"Featured quote or customer testimonial with effects\",\n      \"layout_type\": \"content\",\n      \"element_count\": 3\n    },\n    {\n      \"id\": \"key_metrics_dashboard\",\n      \"name\": \"KPI Dashboard\",\n      \"description\": \"Interactive metrics dashboard with animated counters and effects\",\n      \"layout_type\": \"content\",\n      \"element_count\": 11\n    },\n    {\n      \"id\": \"before_after_comparison\",\n      \"name\": \"Before/After Comparison\",\n      \"description\": \"Dynamic comparison layout with visual dividers and effects\",\n      \"layout_type\": \"content\",\n      \"element_count\": 9\n    },\n    {\n      \"id\": \"team_introduction\",\n      \"name\": \"Team Introduction\",\n      \"description\": \"Team member showcase with photos, roles and effects\",\n      \"layout_type\": \"content\",\n      \"element_count\": 11\n    },\n    {\n      \"id\": \"minimalist_hero\",\n      \"name\": \"Minimalist Hero Slide\",\n      \"description\": \"Clean, spacious design with bold typography and minimal elements\",\n      \"layout_type\": \"content\",\n      \"element_count\": 2\n    },\n    {\n      \"id\": \"neon_cyberpunk\",\n      \"name\": \"Neon Cyberpunk Slide\",\n      \"description\": \"Futuristic design with neon colors and cyber elements\",\n      \"layout_type\": \"content\",\n      \"element_count\": 3\n    },\n    {\n      \"id\": \"nature_organic\",\n      \"name\": \"Organic Nature Slide\",\n      \"description\": \"Earth-toned design with organic shapes and natural textures\",\n      \"layout_type\": \"content\",\n      \"element_count\": 4\n    },\n    {\n      \"id\": \"interactive_poll\",\n      \"name\": \"Interactive Poll Slide\",\n      \"description\": \"Engaging poll slide with interactive elements and real-time visualization\",\n      \"layout_type\": \"content\",\n      \"element_count\": 11\n    },\n    {\n      \"id\": \"split_screen_comparison\",\n      \"name\": \"Split Screen Comparison\",\n      \"description\": \"Modern split-screen layout for comparing two concepts or solutions\",\n      \"layout_type\": \"content\",\n      \"element_count\": 8\n    },\n    {\n      \"id\": \"product_showcase\",\n      \"name\": \"Product Showcase\",\n      \"description\": \"Modern product presentation with custom image masks and interactive elements\",\n      \"layout_type\": \"content\",\n      \"element_count\": 8\n    }\n  ],\n  \"total_templates\": 23,\n  \"usage_examples\": {\n    \"single_slide_example\": {\n      \"description\": \"Apply a single template to a slide\",\n      \"code\": {\n        \"template_id\": \"text_with_image\",\n        \"color_scheme\": \"modern_blue\",\n        \"content_mapping\": {\n          \"title\": \"Our Solution\",\n          \"content\": \"â¢ Increased efficiency by 40%\\nâ¢ Reduced costs significantly\\nâ¢ Improved user satisfaction\"\n        },\n        \"image_paths\": {\n          \"supporting\": \"/path/to/solution_image.jpg\"\n        }\n      }\n    },\n    \"presentation_sequence_example\": {\n      \"description\": \"Create a complete presentation from templates\",\n      \"code\": [\n        {\n          \"template_id\": \"title_slide\",\n          \"content\": {\n            \"title\": \"2024 Business Review\",\n            \"subtitle\": \"Annual Performance Report\",\n            \"author\": \"John Smith, CEO\"\n          }\n        },\n        {\n          \"template_id\": \"agenda_slide\",\n          \"content\": {\n            \"agenda_items\": \"1. Executive Summary\\n\\n2. Financial Performance\\n\\n3. Market Analysis\\n\\n4. Future Strategy\"\n          }\n        },\n        {\n          \"template_id\": \"key_metrics_dashboard\",\n          \"content\": {\n            \"metric_1_value\": \"92%\",\n            \"metric_2_value\": \"$3.2M\",\n            \"metric_3_value\": \"340\",\n            \"metric_4_value\": \"18%\"\n          }\n        },\n        {\n          \"template_id\": \"thank_you_slide\",\n          \"content\": {\n            \"contact\": \"Questions?\\njohn.smith@company.com\\n(555) 123-4567\"\n          }\n        }\n      ]\n    },\n    \"available_templates\": [\n      \"title_slide\",\n      \"text_with_image\",\n      \"two_column_text\",\n      \"two_column_text_images\",\n      \"three_column_layout\",\n      \"agenda_slide\",\n      \"chapter_intro\",\n      \"thank_you_slide\",\n      \"timeline_slide\",\n      \"data_table_slide\",\n      \"chart_comparison\",\n      \"full_image_slide\",\n      \"process_flow\",\n      \"quote_testimonial\",\n      \"key_metrics_dashboard\",\n      \"before_after_comparison\",\n      \"team_introduction\"\n    ],\n    \"color_schemes\": [\n      \"modern_blue\",\n      \"corporate_gray\",\n      \"elegant_green\",\n      \"warm_red\"\n    ]\n  },\n  \"message\": \"Use apply_slide_template to apply templates to slides\"\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "available_templates": [
+                {
+                  "id": "title_slide",
+                  "name": "Dynamic Title Slide",
+                  "description": "Main title slide with gradient background and text effects",
+                  "layout_type": "title",
+                  "element_count": 4
+                },
+                {
+                  "id": "text_with_image",
+                  "name": "Dynamic Text + Image",
+                  "description": "Text content with stylized image and interactive elements",
+                  "layout_type": "content",
+                  "element_count": 6
+                },
+                {
+                  "id": "two_column_text",
+                  "name": "Two Columns of Text",
+                  "description": "Two equal columns of text content with dynamic sizing",
+                  "layout_type": "content",
+                  "element_count": 3
+                },
+                {
+                  "id": "two_column_text_images",
+                  "name": "Two Columns Text + Images",
+                  "description": "Two columns with text and corresponding images with effects",
+                  "layout_type": "content",
+                  "element_count": 5
+                },
+                {
+                  "id": "three_column_layout",
+                  "name": "Three Columns Text + Images",
+                  "description": "Three equal columns with text and images with effects",
+                  "layout_type": "content",
+                  "element_count": 7
+                },
+                {
+                  "id": "agenda_slide",
+                  "name": "Agenda/Directory Page",
+                  "description": "Table of contents or agenda overview with styling",
+                  "layout_type": "content",
+                  "element_count": 3
+                },
+                {
+                  "id": "chapter_intro",
+                  "name": "Chapter Introduction Page",
+                  "description": "Section divider with chapter number and title with effects",
+                  "layout_type": "content",
+                  "element_count": 4
+                },
+                {
+                  "id": "thank_you_slide",
+                  "name": "Thank You/End Page",
+                  "description": "Closing slide with contact information and effects",
+                  "layout_type": "content",
+                  "element_count": 3
+                },
+                {
+                  "id": "timeline_slide",
+                  "name": "Timeline Page",
+                  "description": "Horizontal timeline with milestones and effects",
+                  "layout_type": "content",
+                  "element_count": 10
+                },
+                {
+                  "id": "data_table_slide",
+                  "name": "Data Table Page",
+                  "description": "Slide focused on tabular data presentation with styling",
+                  "layout_type": "content",
+                  "element_count": 3
+                },
+                {
+                  "id": "chart_comparison",
+                  "name": "Chart Comparison Page",
+                  "description": "Two charts side by side for comparison with effects",
+                  "layout_type": "content",
+                  "element_count": 4
+                },
+                {
+                  "id": "full_image_slide",
+                  "name": "Full Image with Overlay Text",
+                  "description": "Large background image with text overlay and effects",
+                  "layout_type": "content",
+                  "element_count": 4
+                },
+                {
+                  "id": "process_flow",
+                  "name": "Process Flow Diagram",
+                  "description": "Step-by-step process visualization with enhanced effects",
+                  "layout_type": "content",
+                  "element_count": 13
+                },
+                {
+                  "id": "quote_testimonial",
+                  "name": "Quote/Testimonial Slide",
+                  "description": "Featured quote or customer testimonial with effects",
+                  "layout_type": "content",
+                  "element_count": 3
+                },
+                {
+                  "id": "key_metrics_dashboard",
+                  "name": "KPI Dashboard",
+                  "description": "Interactive metrics dashboard with animated counters and effects",
+                  "layout_type": "content",
+                  "element_count": 11
+                },
+                {
+                  "id": "before_after_comparison",
+                  "name": "Before/After Comparison",
+                  "description": "Dynamic comparison layout with visual dividers and effects",
+                  "layout_type": "content",
+                  "element_count": 9
+                },
+                {
+                  "id": "team_introduction",
+                  "name": "Team Introduction",
+                  "description": "Team member showcase with photos, roles and effects",
+                  "layout_type": "content",
+                  "element_count": 11
+                },
+                {
+                  "id": "minimalist_hero",
+                  "name": "Minimalist Hero Slide",
+                  "description": "Clean, spacious design with bold typography and minimal elements",
+                  "layout_type": "content",
+                  "element_count": 2
+                },
+                {
+                  "id": "neon_cyberpunk",
+                  "name": "Neon Cyberpunk Slide",
+                  "description": "Futuristic design with neon colors and cyber elements",
+                  "layout_type": "content",
+                  "element_count": 3
+                },
+                {
+                  "id": "nature_organic",
+                  "name": "Organic Nature Slide",
+                  "description": "Earth-toned design with organic shapes and natural textures",
+                  "layout_type": "content",
+                  "element_count": 4
+                },
+                {
+                  "id": "interactive_poll",
+                  "name": "Interactive Poll Slide",
+                  "description": "Engaging poll slide with interactive elements and real-time visualization",
+                  "layout_type": "content",
+                  "element_count": 11
+                },
+                {
+                  "id": "split_screen_comparison",
+                  "name": "Split Screen Comparison",
+                  "description": "Modern split-screen layout for comparing two concepts or solutions",
+                  "layout_type": "content",
+                  "element_count": 8
+                },
+                {
+                  "id": "product_showcase",
+                  "name": "Product Showcase",
+                  "description": "Modern product presentation with custom image masks and interactive elements",
+                  "layout_type": "content",
+                  "element_count": 8
+                }
+              ],
+              "total_templates": 23,
+              "usage_examples": {
+                "single_slide_example": {
+                  "description": "Apply a single template to a slide",
+                  "code": {
+                    "template_id": "text_with_image",
+                    "color_scheme": "modern_blue",
+                    "content_mapping": {
+                      "title": "Our Solution",
+                      "content": "â¢ Increased efficiency by 40%\nâ¢ Reduced costs significantly\nâ¢ Improved user satisfaction"
+                    },
+                    "image_paths": {
+                      "supporting": "/path/to/solution_image.jpg"
+                    }
+                  }
+                },
+                "presentation_sequence_example": {
+                  "description": "Create a complete presentation from templates",
+                  "code": [
+                    {
+                      "template_id": "title_slide",
+                      "content": {
+                        "title": "2024 Business Review",
+                        "subtitle": "Annual Performance Report",
+                        "author": "John Smith, CEO"
+                      }
+                    },
+                    {
+                      "template_id": "agenda_slide",
+                      "content": {
+                        "agenda_items": "1. Executive Summary\n\n2. Financial Performance\n\n3. Market Analysis\n\n4. Future Strategy"
+                      }
+                    },
+                    {
+                      "template_id": "key_metrics_dashboard",
+                      "content": {
+                        "metric_1_value": "92%",
+                        "metric_2_value": "$3.2M",
+                        "metric_3_value": "340",
+                        "metric_4_value": "18%"
+                      }
+                    },
+                    {
+                      "template_id": "thank_you_slide",
+                      "content": {
+                        "contact": "Questions?\njohn.smith@company.com\n(555) 123-4567"
+                      }
+                    }
+                  ]
+                },
+                "available_templates": [
+                  "title_slide",
+                  "text_with_image",
+                  "two_column_text",
+                  "two_column_text_images",
+                  "three_column_layout",
+                  "agenda_slide",
+                  "chapter_intro",
+                  "thank_you_slide",
+                  "timeline_slide",
+                  "data_table_slide",
+                  "chart_comparison",
+                  "full_image_slide",
+                  "process_flow",
+                  "quote_testimonial",
+                  "key_metrics_dashboard",
+                  "before_after_comparison",
+                  "team_introduction"
+                ],
+                "color_schemes": [
+                  "modern_blue",
+                  "corporate_gray",
+                  "elegant_green",
+                  "warm_red"
+                ]
+              },
+              "message": "Use apply_slide_template to apply templates to slides"
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.010103225708007812
+    },
+    {
+      "tool_name": "get_template_info",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"template_id\": \"title_slide\",\n  \"name\": \"Dynamic Title Slide\",\n  \"description\": \"Main title slide with gradient background and text effects\",\n  \"layout_type\": \"title\",\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"role\": \"title\",\n      \"position\": {\n        \"left\": 1.0,\n        \"top\": 2.0,\n        \"width\": 8.0,\n        \"height\": 2.0\n      },\n      \"placeholder_text\": \"Transform Your Business\",\n      \"styling_options\": [\n        \"font_type\",\n        \"font_size\",\n        \"alignment\",\n        \"color_role\",\n        \"text_effects\",\n        \"auto_wrap\",\n        \"auto_fit\",\n        \"gradient_text\",\n        \"gradient_colors\"\n      ]\n    },\n    {\n      \"type\": \"text\",\n      \"role\": \"subtitle\",\n      \"position\": {\n        \"left\": 1.0,\n        \"top\": 4.2,\n        \"width\": 8.0,\n        \"height\": 1.0\n      },\n      \"placeholder_text\": \"Strategic Innovation for 2024\",\n      \"styling_options\": [\n        \"font_type\",\n        \"font_size\",\n        \"alignment\",\n        \"color_role\",\n        \"text_effects\",\n        \"auto_wrap\",\n        \"auto_fit\",\n        \"italic\"\n      ]\n    },\n    {\n      \"type\": \"text\",\n      \"role\": \"author\",\n      \"position\": {\n        \"left\": 1.0,\n        \"top\": 5.8,\n        \"width\": 8.0,\n        \"height\": 0.8\n      },\n      \"placeholder_text\": \"Leadership Team\",\n      \"styling_options\": [\n        \"font_type\",\n        \"font_size\",\n        \"alignment\",\n        \"color_role\",\n        \"text_effects\",\n        \"auto_wrap\",\n        \"bold\"\n      ]\n    },\n    {\n      \"type\": \"shape\",\n      \"role\": \"decorative_accent\",\n      \"position\": {\n        \"left\": 3.5,\n        \"top\": 6.8,\n        \"width\": 3.0,\n        \"height\": 0.1\n      },\n      \"placeholder_text\": \"\",\n      \"styling_options\": [\n        \"fill_gradient\",\n        \"shadow\",\n        \"no_border\"\n      ]\n    }\n  ],\n  \"element_count\": 4,\n  \"has_background\": true,\n  \"background_type\": \"advanced_gradient\",\n  \"color_schemes\": [\n    \"modern_blue\",\n    \"corporate_gray\",\n    \"elegant_green\",\n    \"warm_red\",\n    \"pastel_dream\",\n    \"nature_earth\",\n    \"neon_vibrant\",\n    \"minimalist_mono\"\n  ],\n  \"usage_tip\": \"Use create_slide_from_template with template_id='title_slide' to create a slide with this layout\"\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "template_id": "title_slide",
+              "name": "Dynamic Title Slide",
+              "description": "Main title slide with gradient background and text effects",
+              "layout_type": "title",
+              "elements": [
+                {
+                  "type": "text",
+                  "role": "title",
+                  "position": {
+                    "left": 1.0,
+                    "top": 2.0,
+                    "width": 8.0,
+                    "height": 2.0
+                  },
+                  "placeholder_text": "Transform Your Business",
+                  "styling_options": [
+                    "font_type",
+                    "font_size",
+                    "alignment",
+                    "color_role",
+                    "text_effects",
+                    "auto_wrap",
+                    "auto_fit",
+                    "gradient_text",
+                    "gradient_colors"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "role": "subtitle",
+                  "position": {
+                    "left": 1.0,
+                    "top": 4.2,
+                    "width": 8.0,
+                    "height": 1.0
+                  },
+                  "placeholder_text": "Strategic Innovation for 2024",
+                  "styling_options": [
+                    "font_type",
+                    "font_size",
+                    "alignment",
+                    "color_role",
+                    "text_effects",
+                    "auto_wrap",
+                    "auto_fit",
+                    "italic"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "role": "author",
+                  "position": {
+                    "left": 1.0,
+                    "top": 5.8,
+                    "width": 8.0,
+                    "height": 0.8
+                  },
+                  "placeholder_text": "Leadership Team",
+                  "styling_options": [
+                    "font_type",
+                    "font_size",
+                    "alignment",
+                    "color_role",
+                    "text_effects",
+                    "auto_wrap",
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "shape",
+                  "role": "decorative_accent",
+                  "position": {
+                    "left": 3.5,
+                    "top": 6.8,
+                    "width": 3.0,
+                    "height": 0.1
+                  },
+                  "placeholder_text": "",
+                  "styling_options": [
+                    "fill_gradient",
+                    "shadow",
+                    "no_border"
+                  ]
+                }
+              ],
+              "element_count": 4,
+              "has_background": true,
+              "background_type": "advanced_gradient",
+              "color_schemes": [
+                "modern_blue",
+                "corporate_gray",
+                "elegant_green",
+                "warm_red",
+                "pastel_dream",
+                "nature_earth",
+                "neon_vibrant",
+                "minimalist_mono"
+              ],
+              "usage_tip": "Use create_slide_from_template with template_id='title_slide' to create a slide with this layout"
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.009029150009155273
+    },
+    {
+      "tool_name": "apply_professional_design",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Error executing tool apply_professional_design: 1 validation error for apply_professional_designArguments\ncontent\n  Input should be a valid list [type=list_type, input_value='è¿æ¯åºç¨ä¸ä¸è®¾è®¡çåå®¹', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/list_type"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "execution_time": 0.006013393402099609
+    },
+    {
+      "tool_name": "manage_image",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"error\": \"Image file not found: https://via.placeholder.com/300x200\"\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "error": "Image file not found: https://via.placeholder.com/300x200"
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.008652210235595703
+    },
+    {
+      "tool_name": "manage_fonts",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Error executing tool manage_fonts: 1 validation error for manage_fontsArguments\nfont_path\n  Field required [type=missing, input_value={'operation': 'analyze', ...ation_type': 'business'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "execution_time": 0.006108283996582031
+    },
+    {
+      "tool_name": "apply_slide_template",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"message\": \"Applied template 'title_slide' to slide 0\",\n  \"slide_index\": 0,\n  \"template_applied\": {\n    \"success\": true,\n    \"template_id\": \"title_slide\",\n    \"template_name\": \"Dynamic Title Slide\",\n    \"color_scheme\": \"modern_blue\",\n    \"elements_created\": [\n      {\n        \"type\": \"text\",\n        \"role\": \"title\",\n        \"error\": \"unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'\"\n      },\n      {\n        \"type\": \"text\",\n        \"role\": \"subtitle\",\n        \"error\": \"unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'\"\n      },\n      {\n        \"type\": \"text\",\n        \"role\": \"author\",\n        \"index\": 8,\n        \"enhanced_features\": [\n          \"Automatic text wrapping\",\n          \"Text visual effects\"\n        ]\n      },\n      {\n        \"type\": \"shape\",\n        \"role\": \"decorative_accent\",\n        \"index\": 9,\n        \"enhanced_features\": [\n          \"Gradient fills\",\n          \"Advanced visual effects\"\n        ]\n      }\n    ],\n    \"enhanced_features_applied\": [\n      \"Dynamic text sizing\",\n      \"Automatic text wrapping\",\n      \"Visual effects\",\n      \"Intelligent content adaptation\"\n    ]\n  }\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "message": "Applied template 'title_slide' to slide 0",
+              "slide_index": 0,
+              "template_applied": {
+                "success": true,
+                "template_id": "title_slide",
+                "template_name": "Dynamic Title Slide",
+                "color_scheme": "modern_blue",
+                "elements_created": [
+                  {
+                    "type": "text",
+                    "role": "title",
+                    "error": "unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'"
+                  },
+                  {
+                    "type": "text",
+                    "role": "subtitle",
+                    "error": "unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'"
+                  },
+                  {
+                    "type": "text",
+                    "role": "author",
+                    "index": 8,
+                    "enhanced_features": [
+                      "Automatic text wrapping",
+                      "Text visual effects"
+                    ]
+                  },
+                  {
+                    "type": "shape",
+                    "role": "decorative_accent",
+                    "index": 9,
+                    "enhanced_features": [
+                      "Gradient fills",
+                      "Advanced visual effects"
+                    ]
+                  }
+                ],
+                "enhanced_features_applied": [
+                  "Dynamic text sizing",
+                  "Automatic text wrapping",
+                  "Visual effects",
+                  "Intelligent content adaptation"
+                ]
+              }
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.12491202354431152
+    },
+    {
+      "tool_name": "create_slide_from_template",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"message\": \"Created slide 1 using template 'text_with_image'\",\n  \"slide_index\": 1,\n  \"template_applied\": {\n    \"success\": true,\n    \"template_id\": \"text_with_image\",\n    \"template_name\": \"Dynamic Text + Image\",\n    \"color_scheme\": \"corporate_gray\",\n    \"elements_created\": [\n      {\n        \"type\": \"text\",\n        \"role\": \"title\",\n        \"error\": \"unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'\"\n      },\n      {\n        \"type\": \"shape\",\n        \"role\": \"title_underline\",\n        \"index\": 3,\n        \"enhanced_features\": [\n          \"Gradient fills\",\n          \"Advanced visual effects\"\n        ]\n      },\n      {\n        \"type\": \"text\",\n        \"role\": \"content\",\n        \"error\": \"unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'\"\n      },\n      {\n        \"type\": \"image\",\n        \"role\": \"supporting\",\n        \"index\": 5,\n        \"enhanced_features\": []\n      },\n      {\n        \"type\": \"shape\",\n        \"role\": \"image_frame\",\n        \"index\": 7,\n        \"enhanced_features\": [\n          \"Advanced visual effects\"\n        ]\n      },\n      {\n        \"type\": \"text\",\n        \"role\": \"call_to_action\",\n        \"index\": 8,\n        \"enhanced_features\": [\n          \"Automatic text wrapping\",\n          \"Text visual effects\"\n        ]\n      }\n    ],\n    \"enhanced_features_applied\": [\n      \"Dynamic text sizing\",\n      \"Automatic text wrapping\",\n      \"Visual effects\",\n      \"Intelligent content adaptation\"\n    ]\n  }\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "message": "Created slide 1 using template 'text_with_image'",
+              "slide_index": 1,
+              "template_applied": {
+                "success": true,
+                "template_id": "text_with_image",
+                "template_name": "Dynamic Text + Image",
+                "color_scheme": "corporate_gray",
+                "elements_created": [
+                  {
+                    "type": "text",
+                    "role": "title",
+                    "error": "unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'"
+                  },
+                  {
+                    "type": "shape",
+                    "role": "title_underline",
+                    "index": 3,
+                    "enhanced_features": [
+                      "Gradient fills",
+                      "Advanced visual effects"
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "role": "content",
+                    "error": "unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'"
+                  },
+                  {
+                    "type": "image",
+                    "role": "supporting",
+                    "index": 5,
+                    "enhanced_features": []
+                  },
+                  {
+                    "type": "shape",
+                    "role": "image_frame",
+                    "index": 7,
+                    "enhanced_features": [
+                      "Advanced visual effects"
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "role": "call_to_action",
+                    "index": 8,
+                    "enhanced_features": [
+                      "Automatic text wrapping",
+                      "Text visual effects"
+                    ]
+                  }
+                ],
+                "enhanced_features_applied": [
+                  "Dynamic text sizing",
+                  "Automatic text wrapping",
+                  "Visual effects",
+                  "Intelligent content adaptation"
+                ]
+              }
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.015259742736816406
+    },
+    {
+      "tool_name": "auto_generate_presentation",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"message\": \"Auto-generated 3-slide presentation on 'äººå·¥æºè½ææ¯'\",\n  \"topic\": \"äººå·¥æºè½ææ¯\",\n  \"presentation_type\": \"business\",\n  \"color_scheme\": \"elegant_green\",\n  \"slide_count\": 3,\n  \"generation_result\": {\n    \"success\": true,\n    \"slides_created\": [\n      {\n        \"success\": true,\n        \"template_id\": \"title_slide\",\n        \"template_name\": \"Dynamic Title Slide\",\n        \"color_scheme\": \"elegant_green\",\n        \"elements_created\": [\n          {\n            \"type\": \"text\",\n            \"role\": \"title\",\n            \"error\": \"unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'\"\n          },\n          {\n            \"type\": \"text\",\n            \"role\": \"subtitle\",\n            \"error\": \"unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'\"\n          },\n          {\n            \"type\": \"text\",\n            \"role\": \"author\",\n            \"index\": 4,\n            \"enhanced_features\": [\n              \"Automatic text wrapping\",\n              \"Text visual effects\"\n            ]\n          },\n          {\n            \"type\": \"shape\",\n            \"role\": \"decorative_accent\",\n            \"index\": 5,\n            \"enhanced_features\": [\n              \"Gradient fills\",\n              \"Advanced visual effects\"\n            ]\n          }\n        ],\n        \"enhanced_features_applied\": [\n          \"Dynamic text sizing\",\n          \"Automatic text wrapping\",\n          \"Visual effects\",\n          \"Intelligent content adaptation\"\n        ],\n        \"slide_index\": 0\n      },\n      {\n        \"success\": true,\n        \"template_id\": \"agenda_slide\",\n        \"template_name\": \"Agenda/Directory Page\",\n        \"color_scheme\": \"elegant_green\",\n        \"elements_created\": [\n          {\n            \"type\": \"text\",\n            \"role\": \"title\",\n            \"error\": \"unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'\"\n          },\n          {\n            \"type\": \"shape\",\n            \"role\": \"decorative\",\n            \"index\": 3,\n            \"enhanced_features\": [\n              \"Advanced visual effects\"\n            ]\n          },\n          {\n            \"type\": \"text\",\n            \"role\": \"agenda_items\",\n            \"error\": \"unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'\"\n          }\n        ],\n        \"enhanced_features_applied\": [\n          \"Dynamic text sizing\",\n          \"Automatic text wrapping\",\n          \"Visual effects\",\n          \"Intelligent content adaptation\"\n        ],\n        \"slide_index\": 1\n      },\n      {\n        \"success\": true,\n        \"template_id\": \"key_metrics_dashboard\",\n        \"template_name\": \"KPI Dashboard\",\n        \"color_scheme\": \"elegant_green\",\n        \"elements_created\": [\n          {\n            \"type\": \"text\",\n            \"role\": \"title\",\n            \"error\": \"unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'\"\n          },\n          {\n            \"type\": \"shape\",\n            \"role\": \"metric_1_container\",\n            \"index\": 3,\n            \"enhanced_features\": [\n              \"Gradient fills\",\n              \"Advanced visual effects\"\n            ]\n          },\n          {\n            \"type\": \"text\",\n            \"role\": \"metric_1_value\",\n            \"error\": \"unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'\"\n          },\n          {\n            \"type\": \"text\",\n            \"role\": \"metric_1_label\",\n            \"error\": \"unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'\"\n          },\n          {\n            \"type\": \"shape\",\n            \"role\": \"metric_2_container\",\n            \"index\": 6,\n            \"enhanced_features\": [\n              \"Gradient fills\",\n              \"Advanced visual effects\"\n            ]\n          },\n          {\n            \"type\": \"text\",\n            \"role\": \"metric_2_value\",\n            \"error\": \"unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'\"\n          },\n          {\n            \"type\": \"text\",\n            \"role\": \"metric_2_label\",\n            \"error\": \"unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'\"\n          },\n          {\n            \"type\": \"shape\",\n            \"role\": \"metric_3_container\",\n            \"index\": 9,\n            \"enhanced_features\": [\n              \"Gradient fills\",\n              \"Advanced visual effects\"\n            ]\n          },\n          {\n            \"type\": \"text\",\n            \"role\": \"metric_3_value\",\n            \"error\": \"unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'\"\n          },\n          {\n            \"type\": \"text\",\n            \"role\": \"metric_3_label\",\n            \"error\": \"unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'\"\n          },\n          {\n            \"type\": \"chart\",\n            \"role\": \"trend_visualization\",\n            \"index\": 12,\n            \"enhanced_features\": [\n              \"Advanced visual effects\"\n            ]\n          }\n        ],\n        \"enhanced_features_applied\": [\n          \"Dynamic text sizing\",\n          \"Automatic text wrapping\",\n          \"Visual effects\",\n          \"Intelligent content adaptation\"\n        ],\n        \"slide_index\": 2\n      }\n    ],\n    \"total_slides\": 3,\n    \"color_scheme\": \"elegant_green\"\n  },\n  \"templates_used\": [\n    \"title_slide\",\n    \"agenda_slide\",\n    \"key_metrics_dashboard\"\n  ]\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "message": "Auto-generated 3-slide presentation on 'äººå·¥æºè½ææ¯'",
+              "topic": "äººå·¥æºè½ææ¯",
+              "presentation_type": "business",
+              "color_scheme": "elegant_green",
+              "slide_count": 3,
+              "generation_result": {
+                "success": true,
+                "slides_created": [
+                  {
+                    "success": true,
+                    "template_id": "title_slide",
+                    "template_name": "Dynamic Title Slide",
+                    "color_scheme": "elegant_green",
+                    "elements_created": [
+                      {
+                        "type": "text",
+                        "role": "title",
+                        "error": "unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'"
+                      },
+                      {
+                        "type": "text",
+                        "role": "subtitle",
+                        "error": "unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'"
+                      },
+                      {
+                        "type": "text",
+                        "role": "author",
+                        "index": 4,
+                        "enhanced_features": [
+                          "Automatic text wrapping",
+                          "Text visual effects"
+                        ]
+                      },
+                      {
+                        "type": "shape",
+                        "role": "decorative_accent",
+                        "index": 5,
+                        "enhanced_features": [
+                          "Gradient fills",
+                          "Advanced visual effects"
+                        ]
+                      }
+                    ],
+                    "enhanced_features_applied": [
+                      "Dynamic text sizing",
+                      "Automatic text wrapping",
+                      "Visual effects",
+                      "Intelligent content adaptation"
+                    ],
+                    "slide_index": 0
+                  },
+                  {
+                    "success": true,
+                    "template_id": "agenda_slide",
+                    "template_name": "Agenda/Directory Page",
+                    "color_scheme": "elegant_green",
+                    "elements_created": [
+                      {
+                        "type": "text",
+                        "role": "title",
+                        "error": "unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'"
+                      },
+                      {
+                        "type": "shape",
+                        "role": "decorative",
+                        "index": 3,
+                        "enhanced_features": [
+                          "Advanced visual effects"
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "role": "agenda_items",
+                        "error": "unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'"
+                      }
+                    ],
+                    "enhanced_features_applied": [
+                      "Dynamic text sizing",
+                      "Automatic text wrapping",
+                      "Visual effects",
+                      "Intelligent content adaptation"
+                    ],
+                    "slide_index": 1
+                  },
+                  {
+                    "success": true,
+                    "template_id": "key_metrics_dashboard",
+                    "template_name": "KPI Dashboard",
+                    "color_scheme": "elegant_green",
+                    "elements_created": [
+                      {
+                        "type": "text",
+                        "role": "title",
+                        "error": "unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'"
+                      },
+                      {
+                        "type": "shape",
+                        "role": "metric_1_container",
+                        "index": 3,
+                        "enhanced_features": [
+                          "Gradient fills",
+                          "Advanced visual effects"
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "role": "metric_1_value",
+                        "error": "unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'"
+                      },
+                      {
+                        "type": "text",
+                        "role": "metric_1_label",
+                        "error": "unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'"
+                      },
+                      {
+                        "type": "shape",
+                        "role": "metric_2_container",
+                        "index": 6,
+                        "enhanced_features": [
+                          "Gradient fills",
+                          "Advanced visual effects"
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "role": "metric_2_value",
+                        "error": "unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'"
+                      },
+                      {
+                        "type": "text",
+                        "role": "metric_2_label",
+                        "error": "unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'"
+                      },
+                      {
+                        "type": "shape",
+                        "role": "metric_3_container",
+                        "index": 9,
+                        "enhanced_features": [
+                          "Gradient fills",
+                          "Advanced visual effects"
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "role": "metric_3_value",
+                        "error": "unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'"
+                      },
+                      {
+                        "type": "text",
+                        "role": "metric_3_label",
+                        "error": "unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'"
+                      },
+                      {
+                        "type": "chart",
+                        "role": "trend_visualization",
+                        "index": 12,
+                        "enhanced_features": [
+                          "Advanced visual effects"
+                        ]
+                      }
+                    ],
+                    "enhanced_features_applied": [
+                      "Dynamic text sizing",
+                      "Automatic text wrapping",
+                      "Visual effects",
+                      "Intelligent content adaptation"
+                    ],
+                    "slide_index": 2
+                  }
+                ],
+                "total_slides": 3,
+                "color_scheme": "elegant_green"
+              },
+              "templates_used": [
+                "title_slide",
+                "agenda_slide",
+                "key_metrics_dashboard"
+              ]
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.029323101043701172
+    },
+    {
+      "tool_name": "optimize_slide_text",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"message\": \"Optimized 7 text elements on slide 0\",\n  \"slide_index\": 0,\n  \"optimizations_applied\": [\n    {\n      \"shape_index\": 0,\n      \"optimizations\": [\n        \"Font resized to 24pt\",\n        \"Line spacing set to 1.2\"\n      ]\n    },\n    {\n      \"shape_index\": 1,\n      \"optimizations\": [\n        \"Font resized to 24pt\",\n        \"Text wrapped automatically\",\n        \"Line spacing set to 1.2\"\n      ]\n    },\n    {\n      \"shape_index\": 2,\n      \"optimizations\": [\n        \"Font resized to 22pt\",\n        \"Line spacing set to 1.2\"\n      ]\n    },\n    {\n      \"shape_index\": 4,\n      \"optimizations\": [\n        \"Font resized to 24pt\",\n        \"Line spacing set to 1.2\"\n      ]\n    },\n    {\n      \"shape_index\": 6,\n      \"optimizations\": [\n        \"Font resized to 24pt\",\n        \"Line spacing set to 1.2\"\n      ]\n    },\n    {\n      \"shape_index\": 7,\n      \"optimizations\": [\n        \"Font resized to 24pt\",\n        \"Line spacing set to 1.2\"\n      ]\n    },\n    {\n      \"shape_index\": 8,\n      \"optimizations\": [\n        \"Font resized to 24pt\",\n        \"Line spacing set to 1.2\"\n      ]\n    }\n  ],\n  \"settings\": {\n    \"auto_resize\": true,\n    \"auto_wrap\": true,\n    \"optimize_spacing\": true,\n    \"font_size_range\": \"8-24pt\"\n  }\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "message": "Optimized 7 text elements on slide 0",
+              "slide_index": 0,
+              "optimizations_applied": [
+                {
+                  "shape_index": 0,
+                  "optimizations": [
+                    "Font resized to 24pt",
+                    "Line spacing set to 1.2"
+                  ]
+                },
+                {
+                  "shape_index": 1,
+                  "optimizations": [
+                    "Font resized to 24pt",
+                    "Text wrapped automatically",
+                    "Line spacing set to 1.2"
+                  ]
+                },
+                {
+                  "shape_index": 2,
+                  "optimizations": [
+                    "Font resized to 22pt",
+                    "Line spacing set to 1.2"
+                  ]
+                },
+                {
+                  "shape_index": 4,
+                  "optimizations": [
+                    "Font resized to 24pt",
+                    "Line spacing set to 1.2"
+                  ]
+                },
+                {
+                  "shape_index": 6,
+                  "optimizations": [
+                    "Font resized to 24pt",
+                    "Line spacing set to 1.2"
+                  ]
+                },
+                {
+                  "shape_index": 7,
+                  "optimizations": [
+                    "Font resized to 24pt",
+                    "Line spacing set to 1.2"
+                  ]
+                },
+                {
+                  "shape_index": 8,
+                  "optimizations": [
+                    "Font resized to 24pt",
+                    "Line spacing set to 1.2"
+                  ]
+                }
+              ],
+              "settings": {
+                "auto_resize": true,
+                "auto_wrap": true,
+                "optimize_spacing": true,
+                "font_size_range": "8-24pt"
+              }
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.012206077575683594
+    },
+    {
+      "tool_name": "manage_hyperlinks",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"message\": \"Added hyperlink 'ç¹å»è¿é' -> 'https://www.example.com' to shape 0\",\n  \"text\": \"ç¹å»è¿é\",\n  \"url\": \"https://www.example.com\"\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "message": "Added hyperlink 'ç¹å»è¿é' -> 'https://www.example.com' to shape 0",
+              "text": "ç¹å»è¿é",
+              "url": "https://www.example.com"
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.011060476303100586
+    },
+    {
+      "tool_name": "update_chart_data",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"error\": \"Shape is not a chart\"\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "error": "Shape is not a chart"
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.008040666580200195
+    },
+    {
+      "tool_name": "add_connector",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"error\": \"Failed to add connector: CURVED\"\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "error": "Failed to add connector: CURVED"
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.012172222137451172
+    },
+    {
+      "tool_name": "manage_slide_masters",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"message\": \"Found 1 slide masters\",\n  \"masters\": [\n    {\n      \"index\": 0,\n      \"layout_count\": 11,\n      \"name\": \"\"\n    }\n  ],\n  \"total_masters\": 1\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "message": "Found 1 slide masters",
+              "masters": [
+                {
+                  "index": 0,
+                  "layout_count": 11,
+                  "name": ""
+                }
+              ],
+              "total_masters": 1
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.014217615127563477
+    },
+    {
+      "tool_name": "manage_slide_transitions",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"message\": \"Transition setting requested for slide 0\",\n  \"slide_index\": 0,\n  \"transition_type\": \"fade\",\n  \"duration\": 1.0,\n  \"note\": \"Transition setting has limited support in python-pptx - this is a placeholder for future enhancement\"\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "message": "Transition setting requested for slide 0",
+              "slide_index": 0,
+              "transition_type": "fade",
+              "duration": 1.0,
+              "note": "Transition setting has limited support in python-pptx - this is a placeholder for future enhancement"
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.015084505081176758
+    },
+    {
+      "tool_name": "analyze_template_text_boxes",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"total_slides\": 5,\n  \"slide_dimensions\": {\n    \"width_inches\": 10.0,\n    \"height_inches\": 7.5\n  },\n  \"slides_textboxes\": [\n    [\n      {\n        \"shape_index\": 0,\n        \"slide_index\": 0,\n        \"left\": 0.5,\n        \"top\": 0.3003477690288714,\n        \"width\": 9.0,\n        \"height\": 1.25,\n        \"text\": \"æµè¯å ä½ç¬¦ææ¬ç¹å»è¿é\",\n        \"font_size\": 24.0,\n        \"font_name\": null,\n        \"font_bold\": null\n      },\n      {\n        \"shape_index\": 1,\n        \"slide_index\": 0,\n        \"left\": 0.5,\n        \"top\": 1.75,\n        \"width\": 9.0,\n        \"height\": 4.9496533245844265,\n        \"text\": \"é¡¹ç®1 é¡¹ç®2 é¡¹ç®3\",\n        \"font_size\": null,\n        \"font_name\": null,\n        \"font_bold\": null\n      },\n      {\n        \"shape_index\": 2,\n        \"slide_index\": 0,\n        \"left\": 1.0,\n        \"top\": 2.0,\n        \"width\": 6.0,\n        \"height\": 1.5,\n        \"text\": \"è¿æ¯ä¸ä¸ªæµè¯ææ¬æ¡ï¼ç¨äºæµè¯MCPæå¡å¨çææ¬ç®¡çåè½ã\",\n        \"font_size\": 22.0,\n        \"font_name\": \"å¾®è½¯éé»\",\n        \"font_bold\": true\n      },\n      {\n        \"shape_index\": 6,\n        \"slide_index\": 0,\n        \"left\": 1.0,\n        \"top\": 2.0,\n        \"width\": 8.0,\n        \"height\": 2.0,\n        \"text\": \"åºç¨æ¨¡æ¿æ é¢\",\n        \"font_size\": 24.0,\n        \"font_name\": \"Segoe UI\",\n        \"font_bold\": true\n      },\n      {\n        \"shape_index\": 4,\n        \"slide_index\": 0,\n        \"left\": 2.0,\n        \"top\": 3.0,\n        \"width\": 4.0,\n        \"height\": 2.0,\n        \"text\": \"æµè¯å½¢ç¶\",\n        \"font_size\": 24.0,\n        \"font_name\": null,\n        \"font_bold\": null\n      },\n      {\n        \"shape_index\": 7,\n        \"slide_index\": 0,\n        \"left\": 1.0,\n        \"top\": 4.2,\n        \"width\": 8.0,\n        \"height\": 1.0,\n        \"text\": \"åºç¨æ¨¡æ¿å¯æ é¢\",\n        \"font_size\": 24.0,\n        \"font_name\": \"Segoe UI Light\",\n        \"font_bold\": true\n      },\n      {\n        \"shape_index\": 8,\n        \"slide_index\": 0,\n        \"left\": 1.0,\n        \"top\": 5.8,\n        \"width\": 8.0,\n        \"height\": 0.8,\n        \"text\": \"Leadership Team\",\n        \"font_size\": 24.0,\n        \"font_name\": \"Segoe UI\",\n        \"font_bold\": true\n      },\n      {\n        \"shape_index\": 9,\n        \"slide_index\": 0,\n        \"left\": 3.5,\n        \"top\": 6.8,\n        \"width\": 3.0,\n        \"height\": 0.1,\n        \"text\": \"\",\n        \"font_size\": null,\n        \"font_name\": null,\n        \"font_bold\": null\n      }\n    ],\n    [\n      {\n        \"shape_index\": 0,\n        \"slide_index\": 1,\n        \"left\": 0.5,\n        \"top\": 0.3003477690288714,\n        \"width\": 9.0,\n        \"height\": 1.25,\n        \"text\": \"\",\n        \"font_size\": null,\n        \"font_name\": null,\n        \"font_bold\": null\n      },\n      {\n        \"shape_index\": 2,\n        \"slide_index\": 1,\n        \"left\": 0.5,\n        \"top\": 0.4,\n        \"width\": 9.0,\n        \"height\": 1.0,\n        \"text\": \"ä»æ¨¡æ¿åå»ºçå¹»ç¯ç\",\n        \"font_size\": 41.0,\n        \"font_name\": \"Segoe UI\",\n        \"font_bold\": true\n      },\n      {\n        \"shape_index\": 3,\n        \"slide_index\": 1,\n        \"left\": 0.5,\n        \"top\": 1.3,\n        \"width\": 3.0,\n        \"height\": 0.08,\n        \"text\": \"\",\n        \"font_size\": null,\n        \"font_name\": null,\n        \"font_bold\": null\n      },\n      {\n        \"shape_index\": 6,\n        \"slide_index\": 1,\n        \"left\": 5.0,\n        \"top\": 1.4,\n        \"width\": 4.7,\n        \"height\": 4.4,\n        \"text\": \"\",\n        \"font_size\": null,\n        \"font_name\": null,\n        \"font_bold\": null\n      },\n      {\n        \"shape_index\": 7,\n        \"slide_index\": 1,\n        \"left\": 5.0,\n        \"top\": 1.4,\n        \"width\": 4.7,\n        \"height\": 4.4,\n        \"text\": \"Shape: rectangle\",\n        \"font_size\": null,\n        \"font_name\": null,\n        \"font_bold\": null\n      },\n      {\n        \"shape_index\": 5,\n        \"slide_index\": 1,\n        \"left\": 5.2,\n        \"top\": 1.6,\n        \"width\": 4.3,\n        \"height\": 4.0,\n        \"text\": \"High-Impact Visual\",\n        \"font_size\": null,\n        \"font_name\": null,\n        \"font_bold\": null\n      },\n      {\n        \"shape_index\": 1,\n        \"slide_index\": 1,\n        \"left\": 0.5,\n        \"top\": 1.75,\n        \"width\": 9.0,\n        \"height\": 4.9496533245844265,\n        \"text\": \"\",\n        \"font_size\": null,\n        \"font_name\": null,\n        \"font_bold\": null\n      },\n      {\n        \"shape_index\": 4,\n        \"slide_index\": 1,\n        \"left\": 0.5,\n        \"top\": 1.8,\n        \"width\": 4.3,\n        \"height\": 4.8,\n        \"text\": \"è¿æ¯ä½¿ç¨æ¨¡æ¿åå»ºçåå®¹\",\n        \"font_size\": 18.0,\n        \"font_name\": \"Segoe UI\",\n        \"font_bold\": true\n      },\n      {\n        \"shape_index\": 8,\n        \"slide_index\": 1,\n        \"left\": 2.0,\n        \"top\": 6.0,\n        \"width\": 6.0,\n        \"height\": 0.8,\n        \"text\": \"Ready to Transform? Let's Begin!\",\n        \"font_size\": 14.0,\n        \"font_name\": \"Segoe UI Semibold\",\n        \"font_bold\": true\n      }\n    ],\n    [\n      {\n        \"shape_index\": 0,\n        \"slide_index\": 2,\n        \"left\": 0.5,\n        \"top\": 0.3003477690288714,\n        \"width\": 9.0,\n        \"height\": 1.25,\n        \"text\": \"\",\n        \"font_size\": null,\n        \"font_name\": null,\n        \"font_bold\": null\n      },\n      {\n        \"shape_index\": 1,\n        \"slide_index\": 2,\n        \"left\": 0.5,\n        \"top\": 1.75,\n        \"width\": 9.0,\n        \"height\": 4.9496533245844265,\n        \"text\": \"\",\n        \"font_size\": null,\n        \"font_name\": null,\n        \"font_bold\": null\n      },\n      {\n        \"shape_index\": 2,\n        \"slide_index\": 2,\n        \"left\": 1.0,\n        \"top\": 2.0,\n        \"width\": 8.0,\n        \"height\": 2.0,\n        \"text\": \"äººå·¥æºè½ææ¯\",\n        \"font_size\": 44.0,\n        \"font_name\": \"Segoe UI\",\n        \"font_bold\": true\n      },\n      {\n        \"shape_index\": 3,\n        \"slide_index\": 2,\n        \"left\": 1.0,\n        \"top\": 4.2,\n        \"width\": 8.0,\n        \"height\": 1.0,\n        \"text\": \"Executive Presentation\",\n        \"font_size\": 24.0,\n        \"font_name\": \"Segoe UI Light\",\n        \"font_bold\": true\n      },\n      {\n        \"shape_index\": 4,\n        \"slide_index\": 2,\n        \"left\": 1.0,\n        \"top\": 5.8,\n        \"width\": 8.0,\n        \"height\": 0.8,\n        \"text\": \"Business Team\",\n        \"font_size\": 14.0,\n        \"font_name\": \"Segoe UI\",\n        \"font_bold\": true\n      },\n      {\n        \"shape_index\": 5,\n        \"slide_index\": 2,\n        \"left\": 3.5,\n        \"top\": 6.8,\n        \"width\": 3.0,\n        \"height\": 0.1,\n        \"text\": \"\",\n        \"font_size\": null,\n        \"font_name\": null,\n        \"font_bold\": null\n      }\n    ],\n    [\n      {\n        \"shape_index\": 0,\n        \"slide_index\": 3,\n        \"left\": 0.5,\n        \"top\": 0.3003477690288714,\n        \"width\": 9.0,\n        \"height\": 1.25,\n        \"text\": \"\",\n        \"font_size\": null,\n        \"font_name\": null,\n        \"font_bold\": null\n      },\n      {\n        \"shape_index\": 2,\n        \"slide_index\": 3,\n        \"left\": 0.5,\n        \"top\": 0.5,\n        \"width\": 9.0,\n        \"height\": 0.8,\n        \"text\": \"Agenda\",\n        \"font_size\": 33.0,\n        \"font_name\": \"Segoe UI\",\n        \"font_bold\": true\n      },\n      {\n        \"shape_index\": 1,\n        \"slide_index\": 3,\n        \"left\": 0.5,\n        \"top\": 1.75,\n        \"width\": 9.0,\n        \"height\": 4.9496533245844265,\n        \"text\": \"\",\n        \"font_size\": null,\n        \"font_name\": null,\n        \"font_bold\": null\n      },\n      {\n        \"shape_index\": 3,\n        \"slide_index\": 3,\n        \"left\": 1.0,\n        \"top\": 1.8,\n        \"width\": 8.0,\n        \"height\": 0.1,\n        \"text\": \"\",\n        \"font_size\": null,\n        \"font_name\": null,\n        \"font_bold\": null\n      },\n      {\n        \"shape_index\": 4,\n        \"slide_index\": 3,\n        \"left\": 2.0,\n        \"top\": 2.5,\n        \"width\": 6.0,\n        \"height\": 4.0,\n        \"text\": \"1. Executive Summary 2. Current Situation 3. Analysis & Insights 4.\\nRecommendations 5. Next Steps\",\n        \"font_size\": 10.0,\n        \"font_name\": \"Segoe UI\",\n        \"font_bold\": true\n      }\n    ],\n    [\n      {\n        \"shape_index\": 2,\n        \"slide_index\": 4,\n        \"left\": 0.5,\n        \"top\": 0.2,\n        \"width\": 9.0,\n        \"height\": 0.8,\n        \"text\": \"Key Performance Indicators\",\n        \"font_size\": 33.0,\n        \"font_name\": \"Segoe UI\",\n        \"font_bold\": true\n      },\n      {\n        \"shape_index\": 0,\n        \"slide_index\": 4,\n        \"left\": 0.5,\n        \"top\": 0.3003477690288714,\n        \"width\": 9.0,\n        \"height\": 1.25,\n        \"text\": \"\",\n        \"font_size\": null,\n        \"font_name\": null,\n        \"font_bold\": null\n      },\n      {\n        \"shape_index\": 3,\n        \"slide_index\": 4,\n        \"left\": 0.5,\n        \"top\": 1.3,\n        \"width\": 2.2,\n        \"height\": 2.2,\n        \"text\": \"\",\n        \"font_size\": null,\n        \"font_name\": null,\n        \"font_bold\": null\n      },\n      {\n        \"shape_index\": 6,\n        \"slide_index\": 4,\n        \"left\": 3.2,\n        \"top\": 1.3,\n        \"width\": 2.2,\n        \"height\": 2.2,\n        \"text\": \"\",\n        \"font_size\": null,\n        \"font_name\": null,\n        \"font_bold\": null\n      },\n      {\n        \"shape_index\": 9,\n        \"slide_index\": 4,\n        \"left\": 5.9,\n        \"top\": 1.3,\n        \"width\": 2.2,\n        \"height\": 2.2,\n        \"text\": \"\",\n        \"font_size\": null,\n        \"font_name\": null,\n        \"font_bold\": null\n      },\n      {\n        \"shape_index\": 4,\n        \"slide_index\": 4,\n        \"left\": 0.5,\n        \"top\": 1.6,\n        \"width\": 2.2,\n        \"height\": 0.8,\n        \"text\": \"94%\",\n        \"font_size\": 33.0,\n        \"font_name\": \"Segoe UI\",\n        \"font_bold\": true\n      },\n      {\n        \"shape_index\": 7,\n        \"slide_index\": 4,\n        \"left\": 3.2,\n        \"top\": 1.6,\n        \"width\": 2.2,\n        \"height\": 0.8,\n        \"text\": \"$2.4M\",\n        \"font_size\": 33.0,\n        \"font_name\": \"Segoe UI\",\n        \"font_bold\": true\n      },\n      {\n        \"shape_index\": 10,\n        \"slide_index\": 4,\n        \"left\": 5.9,\n        \"top\": 1.6,\n        \"width\": 2.2,\n        \"height\": 0.8,\n        \"text\": \"247\",\n        \"font_size\": 33.0,\n        \"font_name\": \"Segoe UI\",\n        \"font_bold\": true\n      },\n      {\n        \"shape_index\": 1,\n        \"slide_index\": 4,\n        \"left\": 0.5,\n        \"top\": 1.75,\n        \"width\": 9.0,\n        \"height\": 4.9496533245844265,\n        \"text\": \"\",\n        \"font_size\": null,\n        \"font_name\": null,\n        \"font_bold\": null\n      },\n      {\n        \"shape_index\": 5,\n        \"slide_index\": 4,\n        \"left\": 0.5,\n        \"top\": 2.5,\n        \"width\": 2.2,\n        \"height\": 0.6,\n        \"text\": \"Customer Satisfaction\",\n        \"font_size\": 12.0,\n        \"font_name\": \"Segoe UI\",\n        \"font_bold\": true\n      },\n      {\n        \"shape_index\": 8,\n        \"slide_index\": 4,\n        \"left\": 3.2,\n        \"top\": 2.5,\n        \"width\": 2.2,\n        \"height\": 0.6,\n        \"text\": \"Annual Revenue\",\n        \"font_size\": 18.0,\n        \"font_name\": \"Segoe UI\",\n        \"font_bold\": true\n      },\n      {\n        \"shape_index\": 11,\n        \"slide_index\": 4,\n        \"left\": 5.9,\n        \"top\": 2.5,\n        \"width\": 2.2,\n        \"height\": 0.6,\n        \"text\": \"New Customers\",\n        \"font_size\": 18.0,\n        \"font_name\": \"Segoe UI\",\n        \"font_bold\": true\n      }\n    ]\n  ],\n  \"total_textboxes\": 40\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "total_slides": 5,
+              "slide_dimensions": {
+                "width_inches": 10.0,
+                "height_inches": 7.5
+              },
+              "slides_textboxes": [
+                [
+                  {
+                    "shape_index": 0,
+                    "slide_index": 0,
+                    "left": 0.5,
+                    "top": 0.3003477690288714,
+                    "width": 9.0,
+                    "height": 1.25,
+                    "text": "æµè¯å ä½ç¬¦ææ¬ç¹å»è¿é",
+                    "font_size": 24.0,
+                    "font_name": null,
+                    "font_bold": null
+                  },
+                  {
+                    "shape_index": 1,
+                    "slide_index": 0,
+                    "left": 0.5,
+                    "top": 1.75,
+                    "width": 9.0,
+                    "height": 4.9496533245844265,
+                    "text": "é¡¹ç®1 é¡¹ç®2 é¡¹ç®3",
+                    "font_size": null,
+                    "font_name": null,
+                    "font_bold": null
+                  },
+                  {
+                    "shape_index": 2,
+                    "slide_index": 0,
+                    "left": 1.0,
+                    "top": 2.0,
+                    "width": 6.0,
+                    "height": 1.5,
+                    "text": "è¿æ¯ä¸ä¸ªæµè¯ææ¬æ¡ï¼ç¨äºæµè¯MCPæå¡å¨çææ¬ç®¡çåè½ã",
+                    "font_size": 22.0,
+                    "font_name": "å¾®è½¯éé»",
+                    "font_bold": true
+                  },
+                  {
+                    "shape_index": 6,
+                    "slide_index": 0,
+                    "left": 1.0,
+                    "top": 2.0,
+                    "width": 8.0,
+                    "height": 2.0,
+                    "text": "åºç¨æ¨¡æ¿æ é¢",
+                    "font_size": 24.0,
+                    "font_name": "Segoe UI",
+                    "font_bold": true
+                  },
+                  {
+                    "shape_index": 4,
+                    "slide_index": 0,
+                    "left": 2.0,
+                    "top": 3.0,
+                    "width": 4.0,
+                    "height": 2.0,
+                    "text": "æµè¯å½¢ç¶",
+                    "font_size": 24.0,
+                    "font_name": null,
+                    "font_bold": null
+                  },
+                  {
+                    "shape_index": 7,
+                    "slide_index": 0,
+                    "left": 1.0,
+                    "top": 4.2,
+                    "width": 8.0,
+                    "height": 1.0,
+                    "text": "åºç¨æ¨¡æ¿å¯æ é¢",
+                    "font_size": 24.0,
+                    "font_name": "Segoe UI Light",
+                    "font_bold": true
+                  },
+                  {
+                    "shape_index": 8,
+                    "slide_index": 0,
+                    "left": 1.0,
+                    "top": 5.8,
+                    "width": 8.0,
+                    "height": 0.8,
+                    "text": "Leadership Team",
+                    "font_size": 24.0,
+                    "font_name": "Segoe UI",
+                    "font_bold": true
+                  },
+                  {
+                    "shape_index": 9,
+                    "slide_index": 0,
+                    "left": 3.5,
+                    "top": 6.8,
+                    "width": 3.0,
+                    "height": 0.1,
+                    "text": "",
+                    "font_size": null,
+                    "font_name": null,
+                    "font_bold": null
+                  }
+                ],
+                [
+                  {
+                    "shape_index": 0,
+                    "slide_index": 1,
+                    "left": 0.5,
+                    "top": 0.3003477690288714,
+                    "width": 9.0,
+                    "height": 1.25,
+                    "text": "",
+                    "font_size": null,
+                    "font_name": null,
+                    "font_bold": null
+                  },
+                  {
+                    "shape_index": 2,
+                    "slide_index": 1,
+                    "left": 0.5,
+                    "top": 0.4,
+                    "width": 9.0,
+                    "height": 1.0,
+                    "text": "ä»æ¨¡æ¿åå»ºçå¹»ç¯ç",
+                    "font_size": 41.0,
+                    "font_name": "Segoe UI",
+                    "font_bold": true
+                  },
+                  {
+                    "shape_index": 3,
+                    "slide_index": 1,
+                    "left": 0.5,
+                    "top": 1.3,
+                    "width": 3.0,
+                    "height": 0.08,
+                    "text": "",
+                    "font_size": null,
+                    "font_name": null,
+                    "font_bold": null
+                  },
+                  {
+                    "shape_index": 6,
+                    "slide_index": 1,
+                    "left": 5.0,
+                    "top": 1.4,
+                    "width": 4.7,
+                    "height": 4.4,
+                    "text": "",
+                    "font_size": null,
+                    "font_name": null,
+                    "font_bold": null
+                  },
+                  {
+                    "shape_index": 7,
+                    "slide_index": 1,
+                    "left": 5.0,
+                    "top": 1.4,
+                    "width": 4.7,
+                    "height": 4.4,
+                    "text": "Shape: rectangle",
+                    "font_size": null,
+                    "font_name": null,
+                    "font_bold": null
+                  },
+                  {
+                    "shape_index": 5,
+                    "slide_index": 1,
+                    "left": 5.2,
+                    "top": 1.6,
+                    "width": 4.3,
+                    "height": 4.0,
+                    "text": "High-Impact Visual",
+                    "font_size": null,
+                    "font_name": null,
+                    "font_bold": null
+                  },
+                  {
+                    "shape_index": 1,
+                    "slide_index": 1,
+                    "left": 0.5,
+                    "top": 1.75,
+                    "width": 9.0,
+                    "height": 4.9496533245844265,
+                    "text": "",
+                    "font_size": null,
+                    "font_name": null,
+                    "font_bold": null
+                  },
+                  {
+                    "shape_index": 4,
+                    "slide_index": 1,
+                    "left": 0.5,
+                    "top": 1.8,
+                    "width": 4.3,
+                    "height": 4.8,
+                    "text": "è¿æ¯ä½¿ç¨æ¨¡æ¿åå»ºçåå®¹",
+                    "font_size": 18.0,
+                    "font_name": "Segoe UI",
+                    "font_bold": true
+                  },
+                  {
+                    "shape_index": 8,
+                    "slide_index": 1,
+                    "left": 2.0,
+                    "top": 6.0,
+                    "width": 6.0,
+                    "height": 0.8,
+                    "text": "Ready to Transform? Let's Begin!",
+                    "font_size": 14.0,
+                    "font_name": "Segoe UI Semibold",
+                    "font_bold": true
+                  }
+                ],
+                [
+                  {
+                    "shape_index": 0,
+                    "slide_index": 2,
+                    "left": 0.5,
+                    "top": 0.3003477690288714,
+                    "width": 9.0,
+                    "height": 1.25,
+                    "text": "",
+                    "font_size": null,
+                    "font_name": null,
+                    "font_bold": null
+                  },
+                  {
+                    "shape_index": 1,
+                    "slide_index": 2,
+                    "left": 0.5,
+                    "top": 1.75,
+                    "width": 9.0,
+                    "height": 4.9496533245844265,
+                    "text": "",
+                    "font_size": null,
+                    "font_name": null,
+                    "font_bold": null
+                  },
+                  {
+                    "shape_index": 2,
+                    "slide_index": 2,
+                    "left": 1.0,
+                    "top": 2.0,
+                    "width": 8.0,
+                    "height": 2.0,
+                    "text": "äººå·¥æºè½ææ¯",
+                    "font_size": 44.0,
+                    "font_name": "Segoe UI",
+                    "font_bold": true
+                  },
+                  {
+                    "shape_index": 3,
+                    "slide_index": 2,
+                    "left": 1.0,
+                    "top": 4.2,
+                    "width": 8.0,
+                    "height": 1.0,
+                    "text": "Executive Presentation",
+                    "font_size": 24.0,
+                    "font_name": "Segoe UI Light",
+                    "font_bold": true
+                  },
+                  {
+                    "shape_index": 4,
+                    "slide_index": 2,
+                    "left": 1.0,
+                    "top": 5.8,
+                    "width": 8.0,
+                    "height": 0.8,
+                    "text": "Business Team",
+                    "font_size": 14.0,
+                    "font_name": "Segoe UI",
+                    "font_bold": true
+                  },
+                  {
+                    "shape_index": 5,
+                    "slide_index": 2,
+                    "left": 3.5,
+                    "top": 6.8,
+                    "width": 3.0,
+                    "height": 0.1,
+                    "text": "",
+                    "font_size": null,
+                    "font_name": null,
+                    "font_bold": null
+                  }
+                ],
+                [
+                  {
+                    "shape_index": 0,
+                    "slide_index": 3,
+                    "left": 0.5,
+                    "top": 0.3003477690288714,
+                    "width": 9.0,
+                    "height": 1.25,
+                    "text": "",
+                    "font_size": null,
+                    "font_name": null,
+                    "font_bold": null
+                  },
+                  {
+                    "shape_index": 2,
+                    "slide_index": 3,
+                    "left": 0.5,
+                    "top": 0.5,
+                    "width": 9.0,
+                    "height": 0.8,
+                    "text": "Agenda",
+                    "font_size": 33.0,
+                    "font_name": "Segoe UI",
+                    "font_bold": true
+                  },
+                  {
+                    "shape_index": 1,
+                    "slide_index": 3,
+                    "left": 0.5,
+                    "top": 1.75,
+                    "width": 9.0,
+                    "height": 4.9496533245844265,
+                    "text": "",
+                    "font_size": null,
+                    "font_name": null,
+                    "font_bold": null
+                  },
+                  {
+                    "shape_index": 3,
+                    "slide_index": 3,
+                    "left": 1.0,
+                    "top": 1.8,
+                    "width": 8.0,
+                    "height": 0.1,
+                    "text": "",
+                    "font_size": null,
+                    "font_name": null,
+                    "font_bold": null
+                  },
+                  {
+                    "shape_index": 4,
+                    "slide_index": 3,
+                    "left": 2.0,
+                    "top": 2.5,
+                    "width": 6.0,
+                    "height": 4.0,
+                    "text": "1. Executive Summary 2. Current Situation 3. Analysis & Insights 4.\nRecommendations 5. Next Steps",
+                    "font_size": 10.0,
+                    "font_name": "Segoe UI",
+                    "font_bold": true
+                  }
+                ],
+                [
+                  {
+                    "shape_index": 2,
+                    "slide_index": 4,
+                    "left": 0.5,
+                    "top": 0.2,
+                    "width": 9.0,
+                    "height": 0.8,
+                    "text": "Key Performance Indicators",
+                    "font_size": 33.0,
+                    "font_name": "Segoe UI",
+                    "font_bold": true
+                  },
+                  {
+                    "shape_index": 0,
+                    "slide_index": 4,
+                    "left": 0.5,
+                    "top": 0.3003477690288714,
+                    "width": 9.0,
+                    "height": 1.25,
+                    "text": "",
+                    "font_size": null,
+                    "font_name": null,
+                    "font_bold": null
+                  },
+                  {
+                    "shape_index": 3,
+                    "slide_index": 4,
+                    "left": 0.5,
+                    "top": 1.3,
+                    "width": 2.2,
+                    "height": 2.2,
+                    "text": "",
+                    "font_size": null,
+                    "font_name": null,
+                    "font_bold": null
+                  },
+                  {
+                    "shape_index": 6,
+                    "slide_index": 4,
+                    "left": 3.2,
+                    "top": 1.3,
+                    "width": 2.2,
+                    "height": 2.2,
+                    "text": "",
+                    "font_size": null,
+                    "font_name": null,
+                    "font_bold": null
+                  },
+                  {
+                    "shape_index": 9,
+                    "slide_index": 4,
+                    "left": 5.9,
+                    "top": 1.3,
+                    "width": 2.2,
+                    "height": 2.2,
+                    "text": "",
+                    "font_size": null,
+                    "font_name": null,
+                    "font_bold": null
+                  },
+                  {
+                    "shape_index": 4,
+                    "slide_index": 4,
+                    "left": 0.5,
+                    "top": 1.6,
+                    "width": 2.2,
+                    "height": 0.8,
+                    "text": "94%",
+                    "font_size": 33.0,
+                    "font_name": "Segoe UI",
+                    "font_bold": true
+                  },
+                  {
+                    "shape_index": 7,
+                    "slide_index": 4,
+                    "left": 3.2,
+                    "top": 1.6,
+                    "width": 2.2,
+                    "height": 0.8,
+                    "text": "$2.4M",
+                    "font_size": 33.0,
+                    "font_name": "Segoe UI",
+                    "font_bold": true
+                  },
+                  {
+                    "shape_index": 10,
+                    "slide_index": 4,
+                    "left": 5.9,
+                    "top": 1.6,
+                    "width": 2.2,
+                    "height": 0.8,
+                    "text": "247",
+                    "font_size": 33.0,
+                    "font_name": "Segoe UI",
+                    "font_bold": true
+                  },
+                  {
+                    "shape_index": 1,
+                    "slide_index": 4,
+                    "left": 0.5,
+                    "top": 1.75,
+                    "width": 9.0,
+                    "height": 4.9496533245844265,
+                    "text": "",
+                    "font_size": null,
+                    "font_name": null,
+                    "font_bold": null
+                  },
+                  {
+                    "shape_index": 5,
+                    "slide_index": 4,
+                    "left": 0.5,
+                    "top": 2.5,
+                    "width": 2.2,
+                    "height": 0.6,
+                    "text": "Customer Satisfaction",
+                    "font_size": 12.0,
+                    "font_name": "Segoe UI",
+                    "font_bold": true
+                  },
+                  {
+                    "shape_index": 8,
+                    "slide_index": 4,
+                    "left": 3.2,
+                    "top": 2.5,
+                    "width": 2.2,
+                    "height": 0.6,
+                    "text": "Annual Revenue",
+                    "font_size": 18.0,
+                    "font_name": "Segoe UI",
+                    "font_bold": true
+                  },
+                  {
+                    "shape_index": 11,
+                    "slide_index": 4,
+                    "left": 5.9,
+                    "top": 2.5,
+                    "width": 2.2,
+                    "height": 0.6,
+                    "text": "New Customers",
+                    "font_size": 18.0,
+                    "font_name": "Segoe UI",
+                    "font_bold": true
+                  }
+                ]
+              ],
+              "total_textboxes": 40
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.047557830810546875
+    },
+    {
+      "tool_name": "fill_text_boxes_with_content",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"message\": \"Successfully filled 1 text boxes, 0 errors occurred\",\n  \"success_count\": 1,\n  \"error_count\": 0,\n  \"errors\": null\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "message": "Successfully filled 1 text boxes, 0 errors occurred",
+              "success_count": 1,
+              "error_count": 0,
+              "errors": null
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.008597373962402344
+    },
+    {
+      "tool_name": "auto_fill_template_text_boxes",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Error executing tool auto_fill_template_text_boxes: 2 validation errors for auto_fill_template_text_boxesArguments\nslide_contents.0.slide_index\n  Input should be a valid string [type=string_type, input_value=0, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type\nslide_contents.0.content_list\n  Input should be a valid string [type=string_type, input_value=['èªå¨å¡«ååå®¹1', '..., 'èªå¨å¡«ååå®¹3'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "execution_time": 0.006021022796630859
+    },
+    {
+      "tool_name": "create_presentation_from_templates",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"message\": \"Created presentation with 2 slides\",\n  \"presentation_id\": \"presentation_11\",\n  \"creation_result\": {\n    \"success\": true,\n    \"slides_created\": [\n      {\n        \"success\": true,\n        \"template_id\": \"title_slide\",\n        \"template_name\": \"Dynamic Title Slide\",\n        \"color_scheme\": \"warm_red\",\n        \"elements_created\": [\n          {\n            \"type\": \"text\",\n            \"role\": \"title\",\n            \"error\": \"unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'\"\n          },\n          {\n            \"type\": \"text\",\n            \"role\": \"subtitle\",\n            \"error\": \"unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'\"\n          },\n          {\n            \"type\": \"text\",\n            \"role\": \"author\",\n            \"index\": 4,\n            \"enhanced_features\": [\n              \"Automatic text wrapping\",\n              \"Text visual effects\"\n            ]\n          },\n          {\n            \"type\": \"shape\",\n            \"role\": \"decorative_accent\",\n            \"index\": 5,\n            \"enhanced_features\": [\n              \"Gradient fills\",\n              \"Advanced visual effects\"\n            ]\n          }\n        ],\n        \"enhanced_features_applied\": [\n          \"Dynamic text sizing\",\n          \"Automatic text wrapping\",\n          \"Visual effects\",\n          \"Intelligent content adaptation\"\n        ],\n        \"slide_index\": 0\n      },\n      {\n        \"success\": true,\n        \"template_id\": \"text_with_image\",\n        \"template_name\": \"Dynamic Text + Image\",\n        \"color_scheme\": \"warm_red\",\n        \"elements_created\": [\n          {\n            \"type\": \"text\",\n            \"role\": \"title\",\n            \"error\": \"unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'\"\n          },\n          {\n            \"type\": \"shape\",\n            \"role\": \"title_underline\",\n            \"index\": 3,\n            \"enhanced_features\": [\n              \"Gradient fills\",\n              \"Advanced visual effects\"\n            ]\n          },\n          {\n            \"type\": \"text\",\n            \"role\": \"content\",\n            \"error\": \"unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'\"\n          },\n          {\n            \"type\": \"image\",\n            \"role\": \"supporting\",\n            \"index\": 5,\n            \"enhanced_features\": []\n          },\n          {\n            \"type\": \"shape\",\n            \"role\": \"image_frame\",\n            \"index\": 7,\n            \"enhanced_features\": [\n              \"Advanced visual effects\"\n            ]\n          },\n          {\n            \"type\": \"text\",\n            \"role\": \"call_to_action\",\n            \"index\": 8,\n            \"enhanced_features\": [\n              \"Automatic text wrapping\",\n              \"Text visual effects\"\n            ]\n          }\n        ],\n        \"enhanced_features_applied\": [\n          \"Dynamic text sizing\",\n          \"Automatic text wrapping\",\n          \"Visual effects\",\n          \"Intelligent content adaptation\"\n        ],\n        \"slide_index\": 1\n      }\n    ],\n    \"total_slides\": 2,\n    \"color_scheme\": \"warm_red\"\n  },\n  \"total_slides\": 7\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "message": "Created presentation with 2 slides",
+              "presentation_id": "presentation_11",
+              "creation_result": {
+                "success": true,
+                "slides_created": [
+                  {
+                    "success": true,
+                    "template_id": "title_slide",
+                    "template_name": "Dynamic Title Slide",
+                    "color_scheme": "warm_red",
+                    "elements_created": [
+                      {
+                        "type": "text",
+                        "role": "title",
+                        "error": "unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'"
+                      },
+                      {
+                        "type": "text",
+                        "role": "subtitle",
+                        "error": "unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'"
+                      },
+                      {
+                        "type": "text",
+                        "role": "author",
+                        "index": 4,
+                        "enhanced_features": [
+                          "Automatic text wrapping",
+                          "Text visual effects"
+                        ]
+                      },
+                      {
+                        "type": "shape",
+                        "role": "decorative_accent",
+                        "index": 5,
+                        "enhanced_features": [
+                          "Gradient fills",
+                          "Advanced visual effects"
+                        ]
+                      }
+                    ],
+                    "enhanced_features_applied": [
+                      "Dynamic text sizing",
+                      "Automatic text wrapping",
+                      "Visual effects",
+                      "Intelligent content adaptation"
+                    ],
+                    "slide_index": 0
+                  },
+                  {
+                    "success": true,
+                    "template_id": "text_with_image",
+                    "template_name": "Dynamic Text + Image",
+                    "color_scheme": "warm_red",
+                    "elements_created": [
+                      {
+                        "type": "text",
+                        "role": "title",
+                        "error": "unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'"
+                      },
+                      {
+                        "type": "shape",
+                        "role": "title_underline",
+                        "index": 3,
+                        "enhanced_features": [
+                          "Gradient fills",
+                          "Advanced visual effects"
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "role": "content",
+                        "error": "unsupported operand type(s) for 'in': 'bool' and 'EnumMeta'"
+                      },
+                      {
+                        "type": "image",
+                        "role": "supporting",
+                        "index": 5,
+                        "enhanced_features": []
+                      },
+                      {
+                        "type": "shape",
+                        "role": "image_frame",
+                        "index": 7,
+                        "enhanced_features": [
+                          "Advanced visual effects"
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "role": "call_to_action",
+                        "index": 8,
+                        "enhanced_features": [
+                          "Automatic text wrapping",
+                          "Text visual effects"
+                        ]
+                      }
+                    ],
+                    "enhanced_features_applied": [
+                      "Dynamic text sizing",
+                      "Automatic text wrapping",
+                      "Visual effects",
+                      "Intelligent content adaptation"
+                    ],
+                    "slide_index": 1
+                  }
+                ],
+                "total_slides": 2,
+                "color_scheme": "warm_red"
+              },
+              "total_slides": 7
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.013656377792358398
+    },
+    {
+      "tool_name": "apply_picture_effects",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Error executing tool apply_picture_effects: 1 validation error for apply_picture_effectsArguments\neffects\n  Input should be a valid dictionary [type=dict_type, input_value=['brightness', 'contrast'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.12/v/dict_type"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "execution_time": 0.006043672561645508
+    },
+    {
+      "tool_name": "format_table_cell",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"message\": \"Formatted cell at row 0, column 0 in table at shape index 3 on slide 0\"\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "message": "Formatted cell at row 0, column 0 in table at shape index 3 on slide 0"
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.009063005447387695
+    },
+    {
+      "tool_name": "open_presentation",
+      "success": true,
+      "result": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"error\": \"File not found: test_presentation.pptx\"\n}"
+            }
+          ],
+          "structuredContent": {
+            "result": {
+              "error": "File not found: test_presentation.pptx"
+            }
+          },
+          "isError": false
+        }
+      },
+      "execution_time": 0.008554458618164062
+    }
+  ],
+  "end_time": "2026-01-20 14:00:42"
+}

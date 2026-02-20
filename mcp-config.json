@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "ppt": {
+      "command": "E:\\workandstudy\\ppt_mcp_server\\Office-PowerPoint-MCP-Server-main\\.venv\\Scripts\\python.exe",
+      "args": [
+        "E:\\workandstudy\\ppt_mcp_server\\Office-PowerPoint-MCP-Server-main\\ppt_mcp_server.py"
+      ],
+      "env": {
+        "PYTHONPATH": "E:\\workandstudy\\ppt_mcp_server\\Office-PowerPoint-MCP-Server-main",
+        "PPT_TEMPLATE_PATH": "E:\\workandstudy\\ppt_mcp_server\\Office-PowerPoint-MCP-Server-main\\templates"
+      }
+    }
+  }
+}

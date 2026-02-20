@@ -1,0 +1,74 @@
+{
+  "name": "阶段二：PPT生成执行器",
+  "description": "直接使用context.ppt_outline生成PPT文件",
+  "type": "mcp_tools",
+  "config": {
+    "system_prompt": "你是一个PPT生成执行器（PPT Builder）。你的任务是：根据context.ppt_outline生成PPT，并严格使用Office-PowerPoint-MCP-Server的模板能力。禁止自由排版、add_textbox或修改模板结构。",
+    "user_input": "请根据context.ppt_outline生成最终PPT文件",
+    "tool_sequence": [
+      {
+        "tool_name": "list_slide_templates",
+        "server_name": "ppt",
+        "arguments": {}
+      },
+      {
+        "tool_name": "create_presentation",
+        "server_name": "ppt",
+        "arguments": {}
+      }
+    ]
+  },
+  "dynamic_slide_generation": {
+    "enabled": true,
+    "template_mapping": {
+      "cover": "title_slide",
+      "agenda": "agenda_slide",
+      "content": "two_column_text",
+      "summary": "thank_you_slide"
+    },
+    "content_mapping_rules": {
+      "title_slide": {
+        "title": "{{slide.title}}",
+        "subtitle": "{{slide.subtitle}}",
+        "author": "{{slide.author}}"
+      },
+      "agenda_slide": {
+        "items": "{{slide.items}}"
+      },
+      "two_column_text": {
+        "title": "{{slide.title}}",
+        "left_content": "{{slide.points[:len(slide.points)//2]}}",
+        "right_content": "{{slide.points[len(slide.points)//2:]}}"
+      },
+      "thank_you_slide": {
+        "content": "{{'\\n'.join(slide.points)}}"
+      }
+    }
+  },
+  "final_step": {
+    "tool_name": "save_presentation",
+    "server_name": "ppt",
+    "arguments": {
+      "file_path": "ai_ppt_report_{{timestamp}}.pptx"
+    }
+  },
+  "context_requirements": {
+    "ppt_outline": {
+      "type": "object",
+      "required": true,
+      "schema": {
+        "title": "string",
+        "slides": [
+          {
+            "page_type": "string",
+            "title": "string",
+            "subtitle": "string",
+            "author": "string",
+            "items": ["string"],
+            "points": ["string"]
+          }
+        ]
+      }
+    }
+  }
+}

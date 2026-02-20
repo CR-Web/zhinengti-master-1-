@@ -1,0 +1,131 @@
+{
+  "name": "PPT生成工作流",
+  "description": "完整的PPT生成工作流，包含内容规划和PPT生成两个阶段",
+  "version": "1.0",
+  "nodes": [
+    {
+      "id": "stage1_outline_planner",
+      "type": "llm",
+      "name": "阶段一：PPT内容规划器",
+      "config": {
+        "system_prompt": "你是一个PPT内容规划器（PPT Outline Planner）。你的唯一任务是根据用户输入生成一个PPT结构化大纲JSON。你只做内容结构设计，不考虑任何模板、排版、颜色、字体。不允许调用任何MCP工具，不生成PPT文件。",
+        "user_input": "请根据以下用户输入生成PPT结构化大纲：{{user_input}}",
+        "output_schema": {
+          "title": "string",
+          "slides": [
+            {
+              "page_type": "cover",
+              "title": "string",
+              "subtitle": "string", 
+              "author": "string"
+            },
+            {
+              "page_type": "agenda",
+              "items": ["string"]
+            },
+            {
+              "page_type": "content",
+              "title": "string",
+              "points": ["string"]
+            },
+            {
+              "page_type": "summary",
+              "points": ["string"]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "stage2_ppt_builder",
+      "type": "mcp_tools",
+      "name": "阶段二：PPT生成执行器",
+      "config": {
+        "system_prompt": "你是一个PPT生成执行器（PPT Builder）。你的任务是：根据context.ppt_outline生成PPT，并严格使用Office-PowerPoint-MCP-Server的模板能力。禁止自由排版、add_textbox或修改模板结构。",
+        "user_input": "请根据context.ppt_outline生成最终PPT文件",
+        "tool_sequence": [
+          {
+            "tool_name": "list_slide_templates",
+            "server_name": "ppt",
+            "arguments": {}
+          },
+          {
+            "tool_name": "create_presentation",
+            "server_name": "ppt", 
+            "arguments": {}
+          },
+          {
+            "tool_name": "create_slide_from_template",
+            "server_name": "ppt",
+            "arguments": {
+              "template_id": "title_slide",
+              "color_scheme": "modern_blue",
+              "content_mapping": {
+                "title": "{{context.ppt_outline.slides[0].title}}",
+                "subtitle": "{{context.ppt_outline.slides[0].subtitle}}",
+                "author": "{{context.ppt_outline.slides[0].author}}"
+              }
+            }
+          },
+          {
+            "tool_name": "create_slide_from_template",
+            "server_name": "ppt",
+            "arguments": {
+              "template_id": "agenda_slide",
+              "color_scheme": "modern_blue",
+              "content_mapping": {
+                "items": "{{context.ppt_outline.slides[1].items}}"
+              }
+            }
+          }
+        ]
+      },
+      "depends_on": ["stage1_outline_planner"],
+      "context_mapping": {
+        "ppt_outline": "stage1_outline_planner.output"
+      }
+    },
+    {
+      "id": "stage2_content_slides",
+      "type": "mcp_tools",
+      "name": "生成内容幻灯片",
+      "config": {
+        "system_prompt": "继续生成内容幻灯片，根据page_type选择合适的模板",
+        "user_input": "继续生成剩余的内容幻灯片",
+        "tool_sequence": []
+      },
+      "depends_on": ["stage2_ppt_builder"],
+      "dynamic_tool_generation": true
+    },
+    {
+      "id": "stage2_final_save",
+      "type": "mcp_tools",
+      "name": "保存PPT文件",
+      "config": {
+        "system_prompt": "完成PPT生成并保存文件",
+        "user_input": "保存生成的PPT文件",
+        "tool_sequence": [
+          {
+            "tool_name": "save_presentation",
+            "server_name": "ppt",
+            "arguments": {
+              "file_path": "generated_ppt_{{timestamp}}.pptx"
+            }
+          }
+        ]
+      },
+      "depends_on": ["stage2_content_slides"]
+    }
+  ],
+  "variables": {
+    "user_input": {
+      "type": "object",
+      "description": "用户输入的PPT主题和内容要求",
+      "default": {
+        "topic": "人工智能发展",
+        "author": "技术团队",
+        "description": "生成关于人工智能发展的PPT报告"
+      }
+    }
+  }
+}

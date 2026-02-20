@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "ppt-structure": {
+      "command": "\"E:\\workandstudy\\trae\\zhinengti-master (1)\\zhinengti-master1\\office-powerpoint-mcp-server-main\\.venv\\Scripts\\python.exe\"",
+      "args": [
+        "\"E:\\workandstudy\\trae\\zhinengti-master (1)\\zhinengti-master1\\office-powerpoint-mcp-server-main\\ppt_mcp_server.py\""
+      ],
+      "cwd": "E:\\workandstudy\\trae\\zhinengti-master (1)\\zhinengti-master1\\office-powerpoint-mcp-server-main",
+      "env": {
+        "PYTHONPATH": "E:\\workandstudy\\trae\\zhinengti-master (1)\\zhinengti-master1\\office-powerpoint-mcp-server-main",
+        "PPT_TEMPLATE_PATH": "E:\\workandstudy\\trae\\zhinengti-master (1)\\zhinengti-master1\\office-powerpoint-mcp-server-main\\templates"
+      }
+    }
+  }
+}
